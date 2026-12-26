@@ -72,7 +72,7 @@ test("内容、图片字节和渲染改变会使批准失效；发布补尺寸�
   const temp = await mkdtemp(join(tmpdir(), "digest-desk-"));
   try {
     for (const dir of ["public/images", "app", "lib"]) await mkdir(join(temp, dir), {recursive:true});
-    for (const file of ["app/digest.tsx", "app/globals.css", "lib/types.ts", "lib/site.ts"]) await writeFile(join(temp, file), "fixture");
+    for (const file of ["app/digest.tsx", "app/reader-controls.tsx", "app/globals.css", "lib/types.ts", "lib/site.ts"]) await writeFile(join(temp, file), "fixture");
     await cp("public/images/20260830/jilong-rescue-01.png", join(temp, "public/images/photo.png"));
     const edition = fixture();
     edition.items[0].images = [{path:"/images/photo.png", alt:"照片"}];
@@ -99,4 +99,12 @@ test("CI 新刊检查也拒绝没有工作台的期号，历史刊仍可构建",
   assert.deepEqual(archive.errors, []);
   const publishing = await checkFile(path, {forPublication:true, now:edition.generatedAt});
   assert.match(publishing.errors.join("\n"), /缺少选题工作台/);
+});
+test("历史条目缺少展示段落来源时提示，重新发布会拦截", async () => {
+  const path = "content/editions/2026-09-21-morning.json";
+  const archive = await checkFile(path);
+  assert.deepEqual(archive.errors, []);
+  assert.match(archive.warnings.join("\n"), /展示段落缺少来源映射：sugar-voices/);
+  const publishing = await checkFile(path, {forPublication:true});
+  assert.match(publishing.errors.join("\n"), /展示段落缺少来源映射：sugar-voices/);
 });

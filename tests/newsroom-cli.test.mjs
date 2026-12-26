@@ -15,7 +15,7 @@ test("真实命令串联导入、返工、批准、拒绝过期验收及入库�
   const fails = (result, pattern) => { assert.notEqual(result.status, 0); assert.match(result.stderr + result.stdout, pattern); };
   try {
     for (const dir of ["scripts", "lib", "app", "public/images", "content/editions", ".cache/drafts", ".cache/pool"]) await mkdir(join(root, dir), {recursive:true});
-    for (const file of ["scripts/new-edition.mjs", "scripts/newsroom.mjs", "scripts/publish-edition.mjs", "scripts/validate-content.mjs", "lib/newsroom.mjs", "lib/editorial.mjs", "lib/content-files.mjs", "app/digest.tsx", "app/globals.css", "lib/types.ts", "lib/site.ts"]) await cp(resolve(file), join(root, file));
+    for (const file of ["scripts/new-edition.mjs", "scripts/newsroom.mjs", "scripts/publish-edition.mjs", "scripts/validate-content.mjs", "lib/newsroom.mjs", "lib/editorial.mjs", "lib/content-files.mjs", "app/digest.tsx", "app/reader-controls.tsx", "app/globals.css", "lib/types.ts", "lib/site.ts"]) await cp(resolve(file), join(root, file));
     await cp("public/images/20260830/jilong-rescue-01.png", join(root, "public/images/test.png"));
     const now = new Date().toISOString(), day = beijingDate(now), id = `${day}-morning`, path = `.cache/drafts/${id}.json`;
     succeeds(run("new-edition.mjs", "morning"));
@@ -30,11 +30,15 @@ test("真实命令串联导入、返工、批准、拒绝过期验收及入库�
     await writeJSON("content/catalog.json", {latest:"2026-08-30-evening", editions:["2026-08-30-evening"]});
     const originalCatalog = await readFile(join(root, "content/catalog.json"), "utf8");
     const unchanged = async () => assert.equal(await readFile(join(root, "content/catalog.json"), "utf8"), originalCatalog);
-    await writeJSON(".cache/pool/report.json", {beijingDate:day, startedAt:now, channels:[{platform:"测试社区", url:"https://example.org/hot", kind:"community", status:"read", observedAt:now, evidence:"测试热门议题榜"}], unobservedPlatforms:["测试社区", "未观测平台"]});
+    await writeJSON(".cache/pool/report.json", {beijingDate:day, startedAt:now, channels:[{platform:"测试社区", url:"https://example.org/hot", kind:"ranking", rank:7, status:"read", observedAt:now, evidence:"测试热门议题榜"}], unobservedPlatforms:["测试社区", "未观测平台"]});
     await writeFile(join(root, ".cache/pool/candidates.jsonl"), JSON.stringify({id:"candidate", url:source.url, title:"合成原帖", sightings:[{platform:"测试社区", url:"https://example.org/hot", kind:"community", observedAt:now, evidence:"测试具体原帖"}]}) + "\n");
     succeeds(run("newsroom.mjs", "import", path, ".cache/pool"));
     let current = JSON.parse(await readFile(join(root, path)));
     assert.equal(current.newsroom.observations.length, 2, "同入口的不同观察不丢失");
+    assert.equal(current.newsroom.observations[1].rank, 7);
+    const status = JSON.parse(run("newsroom.mjs","status",path).stdout);
+    assert.equal(status.inventory.rankings[0].rank, 7);
+    assert.ok(status.next.some(hint => hint.includes("热榜待研判")));
     assert.deepEqual(current.newsroom.unobservedPlatforms, ["未观测平台"]);
     fails(run("newsroom.mjs", "review", path), /尚未形成议题|绕过议题/);
     current.newsroom.topics = [{id:"topic", title:"合成主题", priority:"focus", reason:"测试材料价值", decision:"selected", observationIds:["observation-1"], candidateIds:["candidate"], itemIds:["entry"], materials:[{kind:"image", purpose:"测试现场", status:"missing", nextAction:"读取测试源图"}]}];

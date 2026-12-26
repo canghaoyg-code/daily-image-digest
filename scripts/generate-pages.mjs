@@ -6,7 +6,9 @@ const outputDirectory = resolve("_site");
 const basePath = "/daily-image-digest";
 const origin = "https://canghaoyg-code.github.io";
 const catalog = JSON.parse(await readFile("content/catalog.json"));
-const routes = ["/", "/archive/", ...catalog.editions.map(id => `/editions/${id}/`)];
+const pilot = JSON.parse(await readFile("content/pilot.json"));
+const showPilot = pilot.editionDate > catalog.latest.slice(0,10);
+const routes = ["/", "/archive/", "/pilot/", ...catalog.editions.map(id => `/editions/${id}/`)];
 // Only generated, ignored build output is replaced.
 await rm(outputDirectory, { recursive: true, force: true });
 await mkdir(outputDirectory, { recursive: true });
@@ -31,7 +33,7 @@ for (const route of routes) {
 }
 const commit = process.env.GITHUB_SHA ?? execFileSync("git", ["rev-parse", "HEAD"], {encoding:"utf8"}).trim();
 const dirty = !process.env.GITHUB_SHA && !!execFileSync("git", ["status", "--porcelain"], {encoding:"utf8"}).trim();
-await writeFile(resolve(outputDirectory, "release.json"), JSON.stringify({commit, dirty, edition:catalog.latest, builtAt:new Date().toISOString(), routes}, null, 2) + "\n");
+await writeFile(resolve(outputDirectory, "release.json"), JSON.stringify({commit, dirty, edition:showPilot ? pilot.id : catalog.latest, daily:catalog.latest, pilot:pilot.id, builtAt:new Date().toISOString(), routes}, null, 2) + "\n");
 await writeFile(resolve(outputDirectory, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${routes.map(route => `<url><loc>${origin}${basePath}${route}</loc></url>`).join("")}</urlset>`);
 await writeFile(resolve(outputDirectory, ".nojekyll"), "");
 console.log(`已生成 ${routes.length} 个静态页面（含历史期），资源路径由构建配置统一处理。`);

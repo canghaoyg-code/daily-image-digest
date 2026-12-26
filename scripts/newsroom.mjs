@@ -18,19 +18,23 @@ if (command === "import") {
   const desk = edition.newsroom ??= {version:1, observations:[], candidates:[], topics:[]};
   const addObservation = observation => {
     const previous = desk.observations.find(o => o.url === observation.url && o.observedAt === observation.observedAt && o.platform === observation.platform && o.evidence === observation.evidence && o.kind === observation.kind);
-    if (previous) return previous.id;
+    if (previous) {
+      if (observation.rank !== undefined) previous.rank = observation.rank;
+      if (observation.rankRise !== undefined) previous.rankRise = observation.rankRise;
+      return previous.id;
+    }
     const id = `observation-${desk.observations.length + 1}`;
     desk.observations.push({...observation, id});
     return id;
   };
   for (const row of rows) {
-    const observationIds = (row.sightings ?? []).map(s => addObservation({platform:s.platform, url:s.url, kind:s.kind === "feed" ? "feed" : s.kind || "topic-search", status:"read", observedAt:s.observedAt, evidence:s.evidence || (s.kind === "feed" ? "RSS 候选，原页尚未读取" : ""), ...(s.rank !== undefined ? {rank:s.rank} : {})}));
+    const observationIds = (row.sightings ?? []).map(s => addObservation({platform:s.platform, url:s.url, kind:s.kind || "topic-search", status:"read", observedAt:s.observedAt, evidence:s.evidence || (s.kind === "feed" ? "RSS 候选，原页尚未读取" : ""), rank:s.rank, rankRise:s.rankRise}));
     const previous = desk.candidates.find(c => c.url === row.url);
     if (previous) previous.observationIds = [...new Set([...previous.observationIds, ...observationIds])];
     else desk.candidates.push({id:row.id, url:row.url, title:row.title, evidenceKind:row.evidenceKind, timeEvidence:row.timeEvidence, observationIds});
   }
   for (const channel of report.channels.filter(c => c.observedAt && c.evidence || ["unavailable", "restricted", "failed"].includes(c.status))) {
-    addObservation({platform:channel.platform || channel.id, url:channel.url, kind:channel.kind || "feed", status:["ok", "read"].includes(channel.status) ? "read" : channel.status === "restricted" ? "restricted" : "failed", observedAt:channel.observedAt || report.startedAt, evidence:channel.evidence || channel.reason});
+    addObservation({platform:channel.platform || channel.id, url:channel.url, kind:channel.kind || "feed", status:["ok", "read"].includes(channel.status) ? "read" : channel.status === "restricted" ? "restricted" : "failed", observedAt:channel.observedAt || report.startedAt, evidence:channel.evidence || channel.reason, rank:channel.rank});
   }
   desk.unobservedPlatforms = [...new Set([...(desk.unobservedPlatforms ?? []), ...(report.unobservedPlatforms ?? [])])].filter(platform => !desk.observations.some(o => o.platform === platform));
   edition.editorialReview.decision = "revise";

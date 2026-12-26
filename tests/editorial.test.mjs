@@ -69,6 +69,8 @@ test("多声部必须有不同原文、不同角度及可见热度依据", () =>
 });
 test("正文来源和轻读结尾为发布要求", () => {
   const edition = fixture();
+  edition.items[1].blocks[0].sourceIds = [];
+  assert.match(check(edition).errors.join("\n"), /展示段落缺少来源映射/);
   edition.items[0].evidence = [];
   edition.items.at(-1).section = "今日焦点";
   assert.match(check(edition).errors.join("\n"), /正文段落缺少来源/);
@@ -88,6 +90,12 @@ test("新一期不能使用 legacy 或过期日期绕过时效检查", async () 
   assert.ok(report.errors.length > 0);
   const edition = fixture();
   assert.match(validateEdition(edition, {forPublication:true, now:"2026-09-07T12:00:00Z"}).errors.join("\n"), /不是本次北京时间日期/);
+  edition.pilot = true;
+  assert.match(check(edition).errors.join("\n"), /试刊不能作为正式期号/);
+  edition.status = "pilot";
+  assert.match(check(edition).errors.join("\n"), /试刊不能作为正式期号/);
+  edition.generatedAt = "2026-09-07T12:00:00Z";
+  assert.match(validateEdition(edition).errors.join("\n"), /原始成稿日期/);
 });
 test("图片按内容哈希去重，不按文件名凑数量", async () => {
   const temp = await mkdtemp(join(tmpdir(), "digest-images-"));

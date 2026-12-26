@@ -10,8 +10,9 @@ const now = new Date().toISOString();
 console.log(`执行时刻 ${now}；北京时间日期 ${beijingDate(now)}`);
 const edition = JSON.parse(await readFile(input));
 if (edition.status !== "draft") throw new Error("只接受 draft；已发布期号不可重写");
-edition.status = "published";
-const report = validateEdition(edition, {forPublication:true, now});
+const pilot = process.argv[3] === "--pilot";
+edition.status = pilot ? "pilot" : "published";
+const report = validateEdition(edition, {forPublication:!pilot, now});
 const assets = await validateAssets(edition, resolve("public"));
 report.errors.push(...assets.errors);
 const desk = newsroomReport(edition, {now});
@@ -20,10 +21,16 @@ report.errors.push(...validateAcceptance(edition, await productFingerprint(editi
 report.warnings.push(...desk.warnings);
 if (report.errors.length) throw new Error(report.errors.join("\n"));
 const catalog = JSON.parse(await readFile("content/catalog.json"));
+for (const item of edition.items) for (const img of contentImages(item)) Object.assign(img, assets.sizes[img.path]);
+if (pilot) {
+  if (catalog.editions.includes(edition.id)) throw new Error("不可用正式期号制作试刊");
+  await writeFile("content/pilot.json", JSON.stringify(edition, null, 2) + "\n", {flag:"wx"});
+  console.log("试刊已单独保存，正式期号库未变。", report.counts, assets.counts);
+  process.exit(0);
+}
 const currentId = `${beijingDate(now)}-evening`;
 const replacingCurrent = catalog.editions.includes(edition.id) && edition.id === currentId;
 if (catalog.editions.includes(edition.id) && !replacingCurrent || editionOrder(edition.id) < editionOrder(catalog.latest) && !replacingCurrent) throw new Error("不得覆盖历史期或回退最新期");
-for (const item of edition.items) for (const img of contentImages(item)) Object.assign(img, assets.sizes[img.path]);
 const path = `content/editions/${edition.id}.json`;
 if (replacingCurrent) {
   const temporaryEdition = `content/.edition-${process.pid}.json`;

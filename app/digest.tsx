@@ -1,99 +1,152 @@
-/* Native images preserve original editorial assets in a static export. */
 /* eslint-disable @next/next/no-img-element */
 import { sourceKindLabels } from "./briefing-data";
 import { itemImages } from "../lib/editorial.mjs";
 import type { BriefingItem, Edition, EditorialImage, ContentBlock, Source } from "../lib/types";
-import ReaderControls from "./reader-controls";
+import ReaderControls, { Contents, PictureLink } from "./reader-controls";
 import { sitePath, siteUrl } from "../lib/site";
+import type { CSSProperties } from "react";
 
-function assetPath(path: string) {
-  return /^https?:\/\//.test(path) ? path : sitePath(path);
-}
+const external = { target: "_blank", rel: "noreferrer" };
+const two = (n: number) => String(n).padStart(2,"0");
+const clock = (value?: string) => value && new Intl.DateTimeFormat("zh-CN", {
+  timeZone:"Asia/Shanghai", hour:"2-digit", minute:"2-digit", hourCycle:"h23"
+}).format(new Date(value));
 
-function Voice({ source, text, speaker, presentation = "paraphrase" }: { source: Source; text: string; speaker?: string; presentation?: "excerpt" | "translation" | "paraphrase" }) {
+function Voice({ source, text, speaker, presentation = "paraphrase" }: {
+  source: Source; text: string; speaker?: string; presentation?: "excerpt" | "translation" | "paraphrase"
+}) {
   const Label = presentation === "paraphrase" ? "div" : "blockquote";
   const published = source.updatedAt || source.publishedAt;
-  const displayTime = published ? new Intl.DateTimeFormat("zh-CN", {timeZone:"Asia/Shanghai", year:"numeric", month:"numeric", day:"numeric", hour:"2-digit", minute:"2-digit", hourCycle:"h23"}).format(new Date(published)) + " 北京时间" : source.publishedDate || source.timeEvidence;
+  const displayTime = published ? new Intl.DateTimeFormat("zh-CN", {timeZone:"Asia/Shanghai", month:"numeric", day:"numeric", hour:"2-digit", minute:"2-digit", hourCycle:"h23"}).format(new Date(published)) : source.publishedDate || source.timeEvidence;
   return <Label className="voice" data-presentation={presentation}>
-    <div className="voice-byline"><a href={source.url} target="_blank" rel="noreferrer">{source.platform} / {speaker || source.author}</a><span> · {({excerpt:"摘录", translation:"译摘", paraphrase:"转述"})[presentation]}</span></div>
-    {speaker && <small>经 {source.author || source.publisher} 报道；以下时间为报道时间</small>}
+    <div className="voice-byline"><a href={source.url} {...external}>{speaker || source.author || source.publisher}</a>
+      <span>{({excerpt:"摘录", translation:"译摘", paraphrase:"转述"})[presentation]}</span>
+      <small>{speaker && speaker !== source.author ? source.publisher+" 报道于 " : ""}<time dateTime={published || source.publishedDate}>{displayTime}</time></small>
+    </div>
     <p>{text}</p>
-    <small title={source.timeEvidence}><time dateTime={published || source.publishedDate}>{displayTime}</time></small>
-    {source.engagement?.map((metric, i) => <small key={i}> · {({likes:"赞",shares:"转发",comments:"评论",views:"播放",votes:"票"} as Record<string,string>)[metric.kind]} {metric.value}（观测于 {new Intl.DateTimeFormat("zh-CN", {timeZone:"Asia/Shanghai", month:"numeric", day:"numeric", hour:"2-digit", minute:"2-digit", hourCycle:"h23"}).format(new Date(metric.observedAt))} 北京时间）</small>)}
+    {!!source.engagement?.length && <details className="metrics"><summary>查看互动记录</summary>
+      {source.engagement.map((metric, i) => <small key={i}>{({likes:"赞",shares:"转发",comments:"评论",views:"播放",votes:"票"} as Record<string,string>)[metric.kind]} {metric.value}（{new Intl.DateTimeFormat("zh-CN", {timeZone:"Asia/Shanghai", month:"numeric", day:"numeric", hour:"2-digit", minute:"2-digit", hourCycle:"h23"}).format(new Date(metric.observedAt))} 记录）</small>)}
+    </details>}
   </Label>;
 }
 
-function DigestEntry({ item, number, edition }: { item: BriefingItem; number: number; edition: Edition }) {
-  const mediaFirst = ["visual", "feature", "social"].includes(item.format);
-  const images: EditorialImage[] = itemImages(item);
-  const media = (images.length > 0 || item.visualStat) && (
-    <div className="entry-visuals">
-      {images.map((img, i) => (
-        <figure className="entry-image" key={img.path + i}>
-          <a href={assetPath(img.path)} target="_blank" rel="noreferrer">
-            <img src={assetPath(img.path)} alt={img.alt} width={img.width} height={img.height} loading={number === 1 && i === 0 ? "eager" : "lazy"} />
-          </a>
-          <figcaption>{img.caption}{img.sourceUrl && <a href={img.sourceUrl} target="_blank" rel="noreferrer"> · 图片出处</a>}</figcaption>
-        </figure>
-      ))}
-      {item.visualStat && <div className="entry-stat"><span>{item.visualStat.label}</span><strong>{item.visualStat.value}</strong><p>{item.visualStat.note}</p></div>}
-    </div>
-  );
-  const sourceMarks = (sourceIds?: string[]) => sourceIds?.map(id => {
-    const source = edition.sources.find(s => s.id === id);
-    return source && <sup key={id}><a href={source.url} title={source.publisher} target="_blank" rel="noreferrer">〔来源〕</a></sup>;
-  });
-  const displayedVoices = new Set(item.blocks?.filter(block => block.kind === "quote").map(block => JSON.stringify([block.sourceId, block.speaker || "", block.text])));
-  const blockContent = (block: ContentBlock, index: number) => {
-    if (block.kind === "text") return <p key={index}>{block.text}{sourceMarks(block.sourceIds)}</p>;
-    if (block.kind === "stat") return <div className="entry-stat" key={index}><span>{block.label}</span><strong>{block.value}</strong>{block.note && <p>{block.note}{sourceMarks(block.sourceIds)}</p>}</div>;
-    if (block.kind === "image") return <figure className="entry-image block-image" key={index}><a href={assetPath(block.image.path)} target="_blank" rel="noreferrer"><img src={assetPath(block.image.path)} alt={block.image.alt} width={block.image.width} height={block.image.height} loading={number === 1 && index === 0 ? "eager" : "lazy"} /></a><figcaption>{block.image.caption}{block.image.sourceUrl && <a href={block.image.sourceUrl} target="_blank" rel="noreferrer"> · 图片出处</a>}</figcaption></figure>;
-    const source = edition.sources.find(s => s.id === block.sourceId);
-    return source && <Voice key={index} source={source} text={block.text} speaker={block.speaker} presentation={block.presentation} />;
-  };
-  return (
-    <section id={item.id} className={`digest-entry format-${item.format}`}>
-      <div className="entry-labels"><span className="entry-section-label">{item.section}</span>{item.labels?.map(label => <span key={label}>{label}</span>)}</div>
-      <h2><a className="entry-permalink" href={`#${item.id}`} aria-label={`定位第 ${number} 条`}>【{number}】</a><a href={item.href} target="_blank" rel="noreferrer">{item.title}</a></h2>
-      {mediaFirst && media}
-      {edition.status === "legacy" && (item.author || item.engagement) && <p className="entry-source">{item.author}{item.engagement && ` · ${item.engagement}`}</p>}
-      {item.blocks?.map(blockContent) ?? item.details.map((detail, i) => (
-        <p key={i}>{detail}{item.evidence?.filter(p => p.detailIndex === i).flatMap(p => p.sourceIds).map(id => {
-          const source = edition.sources.find(s => s.id === id);
-          return source && <sup key={id}><a href={source.url} title={source.publisher} target="_blank" rel="noreferrer">〔来源〕</a></sup>;
-        })}</p>
-      ))}
-      {item.voices?.filter(voice => !displayedVoices.has(JSON.stringify([voice.sourceId, voice.speaker || "", voice.text]))).map((voice, i) => {
-        const source = edition.sources.find(s => s.id === voice.sourceId);
-        return source && <Voice key={i} source={source} text={voice.text} speaker={voice.speaker} presentation={voice.presentation} />;
-      })}
-      {item.recommendation && <p className="editor-recommendation"><strong>原文看点：</strong>{item.recommendation.replace(/^原文看点[：:]\s*/, "")}</p>}
-      {!mediaFirst && media}
-      <div className="entry-source">来源：{item.source} · {sourceKindLabels[item.sourceKind]} · {item.time} <a href={item.href} target="_blank" rel="noreferrer">原文</a></div>
-      {(item.verificationNote || item.relatedSources?.length || item.discovery) && <details className="source-details">
-        <summary>出处与同题阅读</summary>
-        {item.verificationNote && <p className="verification-note">{item.verificationNote}</p>}
-        {item.discoveryHref && <p><a href={item.discoveryHref}>{item.discovery}</a></p>}
-        {item.relatedSources?.map(s => <p key={s.href}><a href={s.href} target="_blank" rel="noreferrer">{s.label}</a></p>)}
-      </details>}
-    </section>
-  );
+function Photo({ img, lead = false }: {img: EditorialImage; lead?: boolean}) {
+  const url = /^https?:\/\//.test(img.path) ? img.path : sitePath(img.path);
+  const size = img.width && img.height ? {
+    "--photo-width": `min(${img.width}px, ${76*img.width/img.height}dvh)`,
+  } as CSSProperties : undefined;
+  return <figure className={lead ? "entry-image cover" : "entry-image"} style={size}>
+    <PictureLink url={url} caption={img.caption} alt={img.alt}>
+      <img src={url} alt={img.alt} width={img.width} height={img.height} loading={lead || !img.width ? "eager" : "lazy"} />
+    </PictureLink>
+    <figcaption>{img.caption}{img.sourceUrl && <> <a href={img.sourceUrl} {...external}>图片出处</a></>}</figcaption>
+  </figure>;
 }
 
+function DigestEntry({ item, number, edition, continuation, cover }: {
+  item: BriefingItem; number: number; edition: Edition; continuation: boolean; cover?: EditorialImage
+}) {
+  const sourceById = (id: string) => edition.sources.find(s => s.id === id);
+  const sources = (item.sourceIds ?? []).map(sourceById).filter((s):s is Source => !!s);
+  const notes = sources.length > 1 || item.verificationNote || item.relatedSources?.length || item.discoveryHref;
+  const signals = edition.stories?.find(story=>story.id===item.storyId)?.discoverySignals;
+  const references = (ids?:string[]) => sources.length > 1 && ids?.map(id => {
+    const source = sourceById(id);
+    return source && <sup key={id}><a href={source.url} {...external} title={source.publisher} aria-label={"来源 "+source.publisher}>[{sources.indexOf(source)+1}]</a></sup>;
+  });
+  const mediaFirst = ["visual", "feature", "social"].includes(item.format);
+  const media = <>
+    {itemImages(item).map((img: EditorialImage) => <Photo key={img.path} img={img} />)}
+    {item.visualStat && <div className="entry-stat"><span>{item.visualStat.label}</span><strong>{item.visualStat.value}</strong><p>{item.visualStat.note}</p></div>}
+  </>;
+  const blockContent = (block: ContentBlock, index: number) => {
+    if (block.kind === "text") return <p key={index}>{block.text}{references(block.sourceIds)}</p>;
+    if (block.kind === "stat") return <div className="entry-stat" key={index}><span>{block.label}</span><strong>{block.value}</strong><p>{block.note}{references(block.sourceIds)}</p></div>;
+    if (block.kind === "image") return block.image === cover ? null : <Photo key={index} img={block.image} />;
+    const source = sourceById(block.sourceId);
+    return source && <Voice key={index} source={source} {...block} />;
+  };
+  const correction = edition.id === "2026-09-21-morning" && item.id === "sugar-video";
+  return <section id={item.id} className={`digest-entry format-${item.format}${continuation ? " continuation" : ""}`}>
+    {cover && <Photo img={cover} lead />}
+    <div className="entry-labels">
+      <a className="entry-permalink" href={`#${item.id}`} aria-label={`定位第 ${number} 条`}>{two(number)}</a>
+      <span>{continuation ? "同题续读" : item.section}</span>
+      {item.labels?.map(label => <span key={label}>{label}</span>)}
+    </div>
+    <h2><a href={item.href} {...external}>{entryTitle(edition,item)}</a></h2>
+    {mediaFirst && media}
+    {edition.status === "legacy" && (item.author || item.engagement) && <p className="entry-source">{item.author}{item.engagement && " · "+item.engagement}</p>}
+    {correction ? <p className="correction">更正：原配图为人像，无法印证视频中的配料表内容，已撤下。请以发帖者原文为准。</p>
+      : item.blocks?.map(blockContent) ?? item.details.map((detail, i) => <p key={i}>{detail}{references(item.evidence?.find(p => p.detailIndex === i)?.sourceIds)}</p>)}
+    {item.voices?.filter(v => !item.blocks?.some(b => b.kind === "quote" && b.sourceId === v.sourceId && b.speaker === v.speaker && b.text === v.text)).map((voice,i) => {
+      const source = sourceById(voice.sourceId);
+      return source && <Voice key={i} source={source} {...voice} />;
+    })}
+    {item.recommendation && <p className="recommendation"><a href={item.href} {...external}>原文看点</a>{item.recommendation.replace(/^原文看点[：:]\s*/, "")}</p>}
+    {!mediaFirst && media}
+    {item.verificationNote && <p className="verification-note">{item.verificationNote}</p>}
+    <div className="entry-source">
+      <a href={item.href} {...external}>{item.source} · 原文</a><span>{sourceKindLabels[item.sourceKind]}</span><span>{item.time}</span>
+    </div>
+    {(notes || !!signals?.length) && <details className="source-details">
+      <summary>出处与同题阅读</summary>
+      {sources.map((s,i) => <p key={s.id}><a href={s.url} {...external}>[{i+1}] {s.publisher}{s.author && s.author!==s.publisher && " · "+s.author}</a> {s.timeEvidence}</p>)}
+      {item.discoveryHref && <p><a href={item.discoveryHref} {...external}>{item.discovery || "发现线索"}</a></p>}
+      {item.relatedSources?.map(s => <p key={s.href}><a href={s.href} {...external}>{s.label}</a></p>)}
+      {!!signals?.length && <p>热榜记录 · {edition.editionDate} 北京时间</p>}
+      {signals?.map((s,i) => <p key={i}>{clock(s.observedAt)} <a href={s.url} {...external}>{s.platform}</a> · {s.evidence}</p>)}
+    </details>}
+  </section>;
+}
+
+export function Masthead({ archive = sitePath("/archive/"), inArchive = false }: { archive?: string; inArchive?: boolean }) {
+  return <header className="masthead"><div className="frame mast-inner">
+    <a className="brand" href={sitePath("/")}>
+      <svg aria-hidden="true" viewBox="0 0 48 44" width="47" height="44" fill="currentColor">
+        <path d="M3 23a21 21 0 1 1 42 0zM3 26h42v3H3zm3 6h36v3H6zm6 6h24l-12 5z"/>
+      </svg>
+      每日图读
+    </a>
+    <nav aria-label="主导航">
+      {inArchive ? <a href={sitePath("/")}>最新一期</a> : <a href={archive} className="archive-link">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v4H3zM5 9v11h14V9M10 13h4"/></svg>往期</a>}
+      <ReaderControls />
+    </nav>
+  </div></header>;
+}
+
+export const entryTitle = (e:Edition, item:BriefingItem) => e.id === "2026-09-21-morning" && item.id === "sugar-video" ? "配料表讨论的原帖" : item.title;
+
 export default function Digest({ edition, previewIssues = [] }: { edition: Edition; previewIssues?: string[] }) {
-  const archiveHref = edition.status === "draft" ? siteUrl + "archive/" : sitePath("/archive/");
-  const time = (value?: string) => value ? new Intl.DateTimeFormat("zh-CN", {timeZone:"Asia/Shanghai", month:"numeric", day:"numeric", hour:"2-digit", minute:"2-digit", hourCycle:"h23"}).format(new Date(value)) : "";
+  const draft = edition.status === "draft";
+  const archiveHref = draft ? siteUrl + "archive/" : sitePath("/archive/");
+  const publishedOn = new Date(edition.editionDate+"T00:00:00+08:00");
+  const date = new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",year:"numeric",month:"long",day:"numeric", weekday:"long"}).format(publishedOn);
+  const slot = edition.pilot ? "改版试刊" : edition.id.endsWith("morning") ? "早间版" : "晚间版";
+  const contents = edition.items.map(item => ({id:item.id, title:entryTitle(edition,item), deep:item.format==="feature", story:item.storyId}));
+  const firstBlock = edition.items[0]?.blocks?.[0];
+  const cover = firstBlock?.kind === "image" ? firstBlock.image : undefined;
   return <>
-    <header className="topbar"><div className="topbar-inner"><a className="brand" href={sitePath("/")}>每日图读</a><span className="tagline">公开来源 · 观点摘录 · 连续阅读</span><nav aria-label="主导航"><a href={archiveHref}>往期</a></nav></div></header>
-    <main><article className="daily-post" data-edition-id={edition.id} id="today">
-      <header className="post-header"><h1><span>[图读]</span>【{edition.editionDate.replaceAll("-", "")}】{edition.headline}</h1><p>{edition.displayUpdatedAt ?? `${time(edition.generatedAt)} 更新 · ${time(edition.cutoffAt)} 截稿 · ${edition.id.endsWith("morning") ? "早间版" : "晚间版"} · 北京时间`}</p></header>
-      {edition.status === "legacy" && <p className="edition-notice">{edition.editionDate} 历史版 · {edition.legacyNote}</p>}
-      {edition.status === "draft" && <p className="edition-notice" role="status">未发布草稿 · 用于编辑验收，不代表已达到出刊标准。</p>}
-      {edition.status === "draft" && previewIssues.length > 0 && <aside className="edition-notice" aria-label="待完成的编辑检查"><strong>本稿暂不可发布</strong><ul>{previewIssues.map(issue => <li key={issue}>{issue}</li>)}</ul></aside>}
-      <details className="edition-contents"><summary>本期目录 · {edition.items.length} 条</summary><ol>{edition.items.map(item => <li key={item.id}><a href={`#${item.id}`}>{item.title}</a></li>)}</ol></details>
-      <section className="digest-stream" aria-label="本期图文资讯">{edition.items.map((item, index) => <DigestEntry key={item.id} item={item} number={index + 1} edition={edition} />)}</section>
-      <footer>观点仅代表原发布者 · {edition.status === "draft" ? "试刊尚无永久链接" : <a href={sitePath(`/editions/${edition.id}/`)}>本期永久链接</a>} · <a href={archiveHref}>往期图读</a></footer>
-    </article></main>
-    <ReaderControls />
+    <a className="skip" href="#today">跳至正文</a>
+    <Masthead archive={archiveHref} />
+    <main className="frame spread">
+      <article data-edition-id={edition.id} id="today">
+        <header className="post-header">
+          <div className="dateline"><b>{slot}</b><time dateTime={edition.editionDate}>{date}</time><span>{clock(edition.cutoffAt) ? clock(edition.cutoffAt)+" 截稿" : edition.displayUpdatedAt}</span></div>
+          <h1>{edition.headline}</h1>
+        </header>
+        {edition.status === "legacy" && <p className="edition-notice">{edition.editionDate} 历史版 · {edition.legacyNote}</p>}
+        {draft && <p className="edition-notice" role="status">未发布草稿 · 编辑预览</p>}
+        {draft && previewIssues.length > 0 && <aside className="edition-notice" aria-label="待完成的编辑检查"><strong>本稿暂不可发布</strong><ul>{previewIssues.map(issue => <li key={issue}>{issue}</li>)}</ul></aside>}
+        {edition.items.map((item,index) => <DigestEntry key={item.id} item={item} number={index+1} edition={edition}
+          continuation={!!item.storyId && item.storyId === edition.items[index-1]?.storyId} cover={index===0 ? cover : undefined} />)}
+        <footer>
+          <div>{edition.generatedAt && clock(edition.generatedAt)+" 更新 · "}北京时间 · 观点仅代表原发布者</div>
+          <div>{!draft && <a href={sitePath(edition.pilot ? "/pilot/" : `/editions/${edition.id}/`)}>本期永久链接</a>}<a href={archiveHref}>往期图读</a><a href="#today">回到开篇</a></div>
+        </footer>
+      </article>
+      <Contents entries={contents}/>
+    </main>
   </>;
 }

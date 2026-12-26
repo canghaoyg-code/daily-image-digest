@@ -1,5 +1,18 @@
-import { editions } from "../briefing-data";
+import { editions, pilot } from "../briefing-data";
+import { Masthead, entryTitle } from "../digest";
+import ArchiveIndex from "./archive-index";
 import { sitePath } from "../../lib/site";
+
 export default function Archive() {
-  return <main><article className="daily-post"><h1>往期图读</h1><p><a href={sitePath("/")}>返回最新一期</a></p><ul>{[...editions].reverse().map(e => <li key={e.id}><a href={sitePath(`/editions/${e.id}/`)}>{e.editionDate} · {e.headline}</a>{e.status === "legacy" ? "（历史记录）" : ""}</li>)}</ul></article></main>;
+  const issues = [...editions, pilot].sort((a,b)=>b.editionDate.localeCompare(a.editionDate) || a.id.localeCompare(b.id)).map(e=>({
+    id:e.pilot ? "pilot" : e.id, date:e.editionDate, headline:e.headline, legacy:e.status==="legacy", url:sitePath(e.pilot ? "/pilot/" : `/editions/${e.id}/`),
+    entries:e.items.map(item=>({id:item.id,title:entryTitle(e,item)})),
+  }));
+  return <>
+    <Masthead inArchive />
+    <main className="frame archive">
+      <h1>往期图读</h1>
+      <ArchiveIndex issues={issues}/>
+    </main>
+  </>;
 }

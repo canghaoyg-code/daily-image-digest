@@ -35,7 +35,8 @@ export type BriefingItem = {
   image?: string; imageAlt?: string; imageCaption?: string;
 };
 export type Edition = {
-  schemaVersion: number; id: string; editionDate: string; status: "legacy" | "draft" | "published";
+  schemaVersion: number; id: string; editionDate: string; status: "legacy" | "draft" | "published" | "pilot";
+  pilot?: boolean;
   headline: string; cutoffAt?: string; generatedAt?: string; displayUpdatedAt?: string; legacyNote?: string;
   sources: Source[]; items: BriefingItem[];
   editorialReview?: {decision?: "approved" | "revise"; reviewedAt: string; imageRelevance: string; voiceDiversity: string; readingOrder: string; coverage: string};

@@ -13,6 +13,8 @@ if (report.edition.status !== "draft") throw new Error("预览只接受 draft");
 const selectionIssues = report.errors.filter(error => error === "当天内容不足 70%" || error.startsWith("有效独立图片 "));
 const blocking = report.errors.filter(error => !selectionIssues.includes(error));
 if (blocking.length) throw new Error(blocking.join("\n"));
+// Reserve the same space for local images as the static publication.
+const dimensions = report.sizes;
 console.log(JSON.stringify({editionDate:report.edition.editionDate, dates:report.counts, images:report.images, selectionIssues, warnings:report.warnings}, null, 2));
 const entry = "\0digest-preview-entry";
 const server = await createServer({
@@ -29,6 +31,9 @@ const server = await createServer({
         import Digest from '/app/digest.tsx';
         import '/app/globals.css';
         import edition from ${JSON.stringify("/" + relative(process.cwd(), input).split(sep).join("/"))};
+        import {contentImages} from '/lib/editorial.mjs';
+        const sizes = ${JSON.stringify(dimensions)};
+        for(const item of edition.items) for(const img of contentImages(item)) Object.assign(img, sizes[img.path]);
         createRoot(document.getElementById('root')).render(React.createElement(Digest,{edition,previewIssues:${JSON.stringify(selectionIssues)}}));`;
     },
     configureServer(vite) {

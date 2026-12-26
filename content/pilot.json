@@ -1,0 +1,2897 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-26-evening",
+  "editionDate": "2026-12-26",
+  "status": "pilot",
+  "headline": "回家的路，按星期算",
+  "cutoffAt": "2026-12-26T19:27:00+08:00",
+  "generatedAt": "2026-12-26T11:29:39Z",
+  "sources": [
+    {
+      "id": "train",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755270.shtml",
+      "platform": "中国新闻网",
+      "publisher": "中国新闻网",
+      "author": "刘忠俊、王鹏",
+      "publishedAt": "2026-12-26T17:37:00+08:00",
+      "observedAt": "2026-12-26T11:22:21.930Z",
+      "timeEvidence": "原页 26 日 17:37（北京时间）",
+      "excerpt": "新成昆铁路四周年，四川段四年累计发送旅客逾8500万人次。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "am",
+      "url": "https://www.cqdzj.gov.cn/eq_content.php?id=26538&indexid=19&page=1&typeid=259",
+      "platform": "重庆市地震局",
+      "publisher": "重庆市地震局",
+      "author": "重庆市地震局",
+      "publishedAt": "2026-12-26T08:02:00+08:00",
+      "observedAt": "2026-12-26T19:27:00+08:00",
+      "timeEvidence": "原页 26 日 08:02（北京时间）",
+      "excerpt": "06:55 泸县地震，目录记录为 M3.9。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "initial",
+      "url": "https://www.sina.cn/news/detail/5380420486564071.html",
+      "platform": "微博",
+      "publisher": "微博",
+      "author": "中国地震台网速报",
+      "publishedAt": "2026-12-26T17:01:10+08:00",
+      "observedAt": "2026-12-26T11:25:21.369Z",
+      "timeEvidence": "原页 26 日 17:01:10（北京时间）",
+      "excerpt": "16:58 自动测定约4.6级，要求以正式速报为准。",
+      "access": "public",
+      "evidenceKind": "page",
+      "engagement": [
+        {
+          "kind": "shares",
+          "value": 94,
+          "observedAt": "2026-12-26T11:25:21.369Z",
+          "evidence": "新浪新闻对应同一原帖转发(94) 评论(394)"
+        },
+        {
+          "kind": "comments",
+          "value": 394,
+          "observedAt": "2026-12-26T11:25:21.369Z",
+          "evidence": "新浪新闻对应同一原帖转发(94) 评论(394)"
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "url": "https://news.sina.com.cn/c/2026-12-26/doc-inkfnesf6416990.shtml",
+      "platform": "新浪新闻",
+      "publisher": "中国地震局网站",
+      "author": "中国地震局网站",
+      "publishedAt": "2026-12-26T17:09:00+08:00",
+      "observedAt": "2026-12-26T19:27:00+08:00",
+      "timeEvidence": "原页 26 日 17:09（北京时间）",
+      "excerpt": "泸县16:58正式测定4.5级，深度10千米。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "local",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34793153",
+      "platform": "澎湃号",
+      "publisher": "扬子晚报",
+      "author": "扬子晚报",
+      "publishedAt": "2026-12-26T17:30:00+08:00",
+      "observedAt": "2026-12-26T19:27:00+08:00",
+      "timeEvidence": "原页 26 日 17:30（北京时间）",
+      "excerpt": "报道所附评论截图里，龙马潭区、重庆南岸区等地的用户描述了震感。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "sea",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755312.shtml",
+      "platform": "中国新闻网",
+      "publisher": "中国新闻网",
+      "author": "王逸飞",
+      "publishedAt": "2026-12-26T18:19:00+08:00",
+      "observedAt": "2026-12-26T11:22:18.327Z",
+      "timeEvidence": "原页 26 日 18:19（北京时间）",
+      "excerpt": "截至11时浙江99条水上客运航线停航。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "tax",
+      "url": "https://www.ithome.com/1/047/883.htm",
+      "platform": "IT之家",
+      "publisher": "IT之家",
+      "author": "故渊",
+      "publishedAt": "2026-12-26T14:46:30+08:00",
+      "observedAt": "2026-12-26T19:27:00+08:00",
+      "timeEvidence": "原页 26 日 14:46:30（北京时间）",
+      "excerpt": "2.3.8 版更名，登录页扫码提示也有变化。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "village",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755327.shtml",
+      "platform": "中国新闻网",
+      "publisher": "中新社",
+      "author": "江婉琪",
+      "publishedAt": "2026-12-26T18:22:00+08:00",
+      "observedAt": "2026-12-26T11:22:16.737Z",
+      "timeEvidence": "原页 26 日 18:22（北京时间）",
+      "excerpt": "18名青年主理人经营9种业态，陶艺工坊和几家农场合作做礼盒。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "first",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755311.shtml",
+      "platform": "中国新闻网",
+      "publisher": "中新社",
+      "author": "周艺伟",
+      "publishedAt": "2026-12-26T18:41:00+08:00",
+      "observedAt": "2026-12-26T11:22:14.143Z",
+      "timeEvidence": "原页 26 日 18:41（北京时间）",
+      "excerpt": "滨州站的首发列车G7000次，车上展示草柳编等工艺。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "platform": "BBC News",
+      "publisher": "BBC News",
+      "author": "Raffi Berg、Jaroslav Lukiv",
+      "publishedAt": "2026-12-25T21:14:34.173Z",
+      "observedAt": "2026-12-26T11:22:23.296Z",
+      "timeEvidence": "报道 Published 时间 2026-12-25T21:14:34.173Z，北京时间 26 日 05:14",
+      "excerpt": "停火结束后基辅等地再次遇袭，扎波罗热居民楼受损。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "press",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+      "platform": "BBC News",
+      "publisher": "BBC News",
+      "author": "Jessica Lamb",
+      "publishedAt": "2026-12-26T07:05:51.444Z",
+      "observedAt": "2026-12-26T11:25:27.074Z",
+      "timeEvidence": "报道 Published 时间 2026-12-26T07:05:51.444Z，北京时间 26 日 15:05",
+      "excerpt": "巴基斯坦方面提及监管要求，半岛电视台要求撤回禁令。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "books",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34785703",
+      "platform": "澎湃新闻",
+      "publisher": "澎湃新闻",
+      "author": "秦盛",
+      "publishedAt": "2026-12-25T16:42:00+08:00",
+      "observedAt": "2026-12-26T19:27:00+08:00",
+      "timeEvidence": "原页 25 日 16:42（北京时间）",
+      "excerpt": "受访书商的询价单与31批运输记录是两类证据。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "liaozhai",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34780680",
+      "platform": "澎湃新闻",
+      "publisher": "澎湃新闻",
+      "author": "高丹",
+      "publishedAt": "2026-12-26T15:35:00+08:00",
+      "observedAt": "2026-12-26T19:27:00+08:00",
+      "timeEvidence": "原页 26 日 15:35（北京时间）",
+      "excerpt": "改编版把霍女写成纸人，又把她放进另一篇《瘦马》。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "tv",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755235.shtml",
+      "platform": "中国新闻网",
+      "publisher": "中国新闻网",
+      "author": "上官云",
+      "publishedAt": "2026-12-26T15:33:00+08:00",
+      "observedAt": "2026-12-26T11:25:25.779Z",
+      "timeEvidence": "原页 26 日 15:33（北京时间）",
+      "excerpt": "张国强回忆第一次演高城和整编后那场戏，导演态度发生变化。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "star",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+      "platform": "BBC News",
+      "publisher": "BBC News",
+      "author": "Angus Thompson",
+      "publishedAt": "2026-12-24T14:22:48.867Z",
+      "observedAt": "2026-12-26T11:22:35.387Z",
+      "timeEvidence": "报道 Published 时间 2026-12-24T14:22:48.867Z，北京时间 24 日 22:22",
+      "excerpt": "钱德拉望远镜的X射线数据参与绘制NGC 2264，彩点是年轻恒星。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "dim-sum",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755323.shtml",
+      "platform": "中国新闻网",
+      "publisher": "中国新闻网",
+      "author": "李晓春、郭军",
+      "publishedAt": "2026-12-26T18:22:00+08:00",
+      "observedAt": "2026-12-26T11:22:33.667Z",
+      "timeEvidence": "原页 26 日 18:22（北京时间）",
+      "excerpt": "梅安利说，学徒时最怕包干蒸烧卖。永利招牌沿自父亲的大排档。",
+      "access": "public",
+      "evidenceKind": "page"
+    },
+    {
+      "id": "dogs",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
+      "platform": "BBC News",
+      "publisher": "BBC News",
+      "author": "Nikita Yadav",
+      "publishedAt": "2026-12-26T02:46:24.760Z",
+      "observedAt": "2026-12-26T11:22:27.214Z",
+      "timeEvidence": "报道 Published 时间 2026-12-26T02:46:24.760Z，北京时间 26 日 10:46",
+      "excerpt": "年度网络观察提到德里一场有64只候选狗的选举。",
+      "access": "public",
+      "evidenceKind": "page"
+    }
+  ],
+  "stories": [
+    {
+      "id": "luzhou",
+      "multiVoice": true,
+      "discoverySignals": [
+        {
+          "platform": "微博",
+          "rank": 7,
+          "evidence": "四川泸州地震，本次榜单可见第7位",
+          "kind": "ranking",
+          "url": "https://s.weibo.com/top/summary",
+          "status": "read",
+          "observedAt": "2026-12-26T19:21:35+08:00"
+        },
+        {
+          "platform": "微博",
+          "rank": 39,
+          "evidence": "重庆震感，本次榜单可见第39位",
+          "kind": "ranking",
+          "url": "https://s.weibo.com/top/summary",
+          "status": "read",
+          "observedAt": "2026-12-26T19:21:35+08:00"
+        },
+        {
+          "platform": "百度",
+          "rank": 1,
+          "evidence": "四川泸州市发生4.5级地震，本次榜单可见第1位",
+          "kind": "ranking",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "status": "read",
+          "observedAt": "2026-12-26T19:21:02+08:00"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "train",
+      "title": "新成昆铁路通车四年",
+      "section": "今日焦点",
+      "format": "visual",
+      "source": "中国新闻网",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.chinanews.com.cn/cj/2026/12-26/10755270.shtml",
+      "time": "2026-12-26 17:37（北京时间）",
+      "details": [
+        "刘梅家在四川甘洛，在西昌上班。说起这段回家路，她按星期算。新成昆铁路12 月 26 日全线通车满四年。据成都局统计，四年里，光四川段就发送旅客超过 8500 万人次。",
+        "在成都务工的阿木以合也是甘洛人。他的行程还多一截。动车到甘洛南，下车再换汽车，才算到家。"
+      ],
+      "blocks": [
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/26-0.jpg",
+            "alt": "绿色复兴号亮着车灯驶入站台，旅客带着行李在黄线内等候",
+            "caption": "新成昆铁路，一列复兴号进站。余培胤 摄",
+            "relevance": "站台上的行李与等车的人交代了通勤场景。",
+            "kind": "original",
+            "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755270.shtml",
+            "originalUrl": "https://i2.chinanews.com.cn/simg/ypt/2026/261226/4fc969c6-0b2a-4284-b802-229b21a8b68c_zsite.jpg",
+            "width": 700,
+            "height": 466
+          }
+        },
+        {
+          "kind": "text",
+          "text": "刘梅家在四川甘洛，在西昌上班。说起这段回家路，她按星期算。新成昆铁路12 月 26 日全线通车满四年。据成都局统计，四年里，光四川段就发送旅客超过 8500 万人次。",
+          "sourceIds": [
+            "train"
+          ]
+        },
+        {
+          "kind": "quote",
+          "sourceId": "train",
+          "speaker": "刘梅",
+          "role": "ordinary-user",
+          "presentation": "excerpt",
+          "text": "每个周末回家，动车一个多小时就到。"
+        },
+        {
+          "kind": "text",
+          "text": "在成都务工的阿木以合也是甘洛人。他的行程还多一截。动车到甘洛南，下车再换汽车，才算到家。",
+          "sourceIds": [
+            "train"
+          ]
+        },
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/26-2.jpg",
+            "alt": "成都南站检票口外，人们拖着行李箱排成长队",
+            "caption": "成都南站，去攀枝花方向的队伍。付豪 摄",
+            "relevance": "看清车站里实际排队的情形。",
+            "kind": "original",
+            "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755270.shtml",
+            "originalUrl": "https://i2.chinanews.com.cn/simg/ypt/2026/261226/4389afa3-f020-4548-8a9b-5832f1137e41_zsite.jpg",
+            "width": 700,
+            "height": 466
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "train"
+          ]
+        },
+        {
+          "detailIndex": 1,
+          "sourceIds": [
+            "train"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "train"
+      ],
+      "freshnessSourceId": "train",
+      "selectionReason": "用通勤者的一句话对照四年的客流总数。",
+      "voices": [
+        {
+          "sourceId": "train",
+          "speaker": "刘梅",
+          "role": "ordinary-user",
+          "presentation": "excerpt",
+          "text": "每个周末回家，动车一个多小时就到。",
+          "angle": "西昌与甘洛之间的周末往返"
+        }
+      ]
+    },
+    {
+      "id": "quake",
+      "title": "泸县下午这次地震，为何有两个震级？",
+      "section": "今日焦点",
+      "format": "social",
+      "source": "中国地震局网站",
+      "sourceType": "地震速报与读者留言",
+      "sourceKind": "official",
+      "href": "https://news.sina.com.cn/c/2026-12-26/doc-inkfnesf6416990.shtml",
+      "time": "2026-12-26 17:09（北京时间）",
+      "details": [
+        "上午 6 时 55 分，四川泸县发生 3.9 级地震。下午 4 时 58 分，当地又震了一次。关于下午这一次，先后出现了两条消息。",
+        "两条消息相隔几分钟。先发出的是自动测定，之后的正式速报修正了震级。",
+        "扬子晚报刊出的另一张留言截图里，有人写到龙马潭区的窗户响了，还有人说，躺在床上感觉晃了两三下。"
+      ],
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "上午 6 时 55 分，四川泸县发生 3.9 级地震。下午 4 时 58 分，当地又震了一次。关于下午这一次，先后出现了两条消息。",
+          "sourceIds": [
+            "am",
+            "final"
+          ]
+        },
+        {
+          "kind": "quote",
+          "sourceId": "initial",
+          "role": "official",
+          "presentation": "excerpt",
+          "text": "发生4.6级左右地震，最终结果以正式速报为准。"
+        },
+        {
+          "kind": "quote",
+          "sourceId": "final",
+          "role": "official",
+          "text": "正式测定为 4.5 级，震源深度 10 千米。",
+          "presentation": "paraphrase"
+        },
+        {
+          "kind": "text",
+          "text": "两条消息相隔几分钟。先发出的是自动测定，之后的正式速报修正了震级。",
+          "sourceIds": [
+            "initial",
+            "final"
+          ]
+        },
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/m0.jpg",
+            "alt": "中国地震台网中心地图上，震中标记在泸州以北、重庆以西",
+            "caption": "泸县震中位置。中国地震台网中心制图，扬子晚报刊载",
+            "relevance": "同时标出泸州、宜宾与重庆，便于对照震感所在位置。",
+            "kind": "original",
+            "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34793153",
+            "originalUrl": "https://imgpai.thepaper.cn/pphimage/20261226/d8c6fdaf-a3c1-44d4-9355-fe7967c94d75.jpg",
+            "width": 690,
+            "height": 518
+          }
+        },
+        {
+          "kind": "quote",
+          "sourceId": "local",
+          "speaker": "一位自述在重庆的网友",
+          "role": "ordinary-user",
+          "presentation": "excerpt",
+          "text": "我第一时间打开地震网 没有消息 我还以为我感觉出问题了"
+        },
+        {
+          "kind": "text",
+          "text": "扬子晚报刊出的另一张留言截图里，有人写到龙马潭区的窗户响了，还有人说，躺在床上感觉晃了两三下。",
+          "sourceIds": [
+            "local"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "am",
+            "final"
+          ]
+        },
+        {
+          "detailIndex": 1,
+          "sourceIds": [
+            "initial",
+            "final"
+          ]
+        },
+        {
+          "detailIndex": 2,
+          "sourceIds": [
+            "local"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "final",
+        "initial",
+        "am",
+        "local"
+      ],
+      "freshnessSourceId": "final",
+      "selectionReason": "百度与微博同时观察到泸州、重庆两地的关注。区分上午、下午与自动、正式测定，核对截图语境。",
+      "voices": [
+        {
+          "sourceId": "initial",
+          "role": "official",
+          "presentation": "excerpt",
+          "text": "发生4.6级左右地震，最终结果以正式速报为准。",
+          "angle": "17时01分的自动测定明确留有修正余地"
+        },
+        {
+          "sourceId": "final",
+          "role": "official",
+          "text": "正式测定为 4.5 级，震源深度 10 千米。",
+          "presentation": "paraphrase",
+          "angle": "正式速报定值与震源深度"
+        },
+        {
+          "sourceId": "local",
+          "speaker": "一位自述在重庆的网友",
+          "role": "ordinary-user",
+          "presentation": "excerpt",
+          "text": "我第一时间打开地震网 没有消息 我还以为我感觉出问题了",
+          "angle": "一次查不到即时消息的个人经历"
+        }
+      ],
+      "storyId": "luzhou",
+      "verificationNote": "网友感受来自扬子晚报刊出的留言截图，所标时间为报道时间。"
+    },
+    {
+      "id": "sea",
+      "title": "浙江沿海，99 条水上客运航线停航",
+      "section": "今日焦点",
+      "format": "standard",
+      "source": "中国新闻网",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.chinanews.com.cn/sh/2026/12-26/10755312.shtml",
+      "time": "2026-12-26 18:19（北京时间）",
+      "details": [
+        "从 25 日起，强冷空气把大风带到了浙江沿海。浙江海事局统计到 26 日 11 时，全省有 99 条水上客运航线停航，沿海水工项目也全部停工。海事部门趁风力减弱的间隙，优先安排能源等重点物资运输。"
+      ],
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "从 25 日起，强冷空气把大风带到了浙江沿海。浙江海事局统计到 26 日 11 时，全省有 99 条水上客运航线停航，沿海水工项目也全部停工。海事部门趁风力减弱的间隙，优先安排能源等重点物资运输。",
+          "sourceIds": [
+            "sea"
+          ]
+        },
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/15-0.jpg",
+            "alt": "戴着安全帽的作业人员沿网梯从船上下到码头",
+            "caption": "12 月 25 日，浙江沿海水工项目人员撤离。浙江海事局供图",
+            "relevance": "呈现前一天工作人员如何离船。",
+            "kind": "original",
+            "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-26/10755312.shtml",
+            "originalUrl": "https://i2.chinanews.com.cn/simg/ypt/2026/261226/3fe57357-6c9d-4675-851b-0736d706eaf6_zsite.jpg",
+            "width": 700,
+            "height": 525
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "sea"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sea"
+      ],
+      "freshnessSourceId": "sea",
+      "selectionReason": "天气榜单之外，海事部门给出停航范围与统计时点。"
+    },
+    {
+      "id": "tax",
+      "title": "手机里的「个人所得税」换了名字",
+      "section": "今日焦点",
+      "format": "brief",
+      "source": "IT之家",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.ithome.com/1/047/883.htm",
+      "time": "2026-12-26 14:46（北京时间）",
+      "details": [
+        "据 IT 之家，应用更新到 2.3.8 版后，名字改为「个人税费」。自然人电子税务局的扫码登录提示也改了。版本日志里只有一句「优化部分功能的用户体验」。"
+      ],
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "据 IT 之家，应用更新到 2.3.8 版后，名字改为「个人税费」。自然人电子税务局的扫码登录提示也改了。版本日志里只有一句「优化部分功能的用户体验」。",
+          "sourceIds": [
+            "tax"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "tax"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "tax"
+      ],
+      "freshnessSourceId": "tax",
+      "selectionReason": "核对更名版本及更新说明，避免推断政策。"
+    },
+    {
+      "id": "village",
+      "title": "「一人公司」接了个一个人做不完的活",
+      "section": "今日焦点",
+      "format": "standard",
+      "source": "中新社",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.chinanews.com.cn/cj/2026/12-26/10755327.shtml",
+      "time": "2026-12-26 18:22（北京时间）",
+      "details": [
+        "安徽芜湖的塔影粼粼村，2000 年由两个村合并而来。村里人叫它「00 后」村。18 位年轻人来这里开店、办工坊，其中不少人各自开着一家「一人公司」。",
+        "做陶艺的徐本雪找来附近几家农场。礼盒里要装的，是村里的家禽、蔬菜和水果，做好了一起放到网上卖。"
+      ],
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "安徽芜湖的塔影粼粼村，2000 年由两个村合并而来。村里人叫它「00 后」村。18 位年轻人来这里开店、办工坊，其中不少人各自开着一家「一人公司」。",
+          "sourceIds": [
+            "village"
+          ]
+        },
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/10-0.jpg",
+            "alt": "从高处看，村舍沿河岸和水塘间的狭长地带排列",
+            "caption": "芜湖塔影粼粼村。弋江区供图，资料图",
+            "relevance": "能看到村舍、田地和水面之间的距离。",
+            "kind": "background",
+            "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755327.shtml",
+            "originalUrl": "https://i2.chinanews.com.cn/simg/ypt/2026/261226/8a297138-24fc-4cf9-a850-d5041a28e21b_zsite.jpg",
+            "width": 700,
+            "height": 393
+          }
+        },
+        {
+          "kind": "quote",
+          "sourceId": "village",
+          "speaker": "陶艺工坊主理人徐本雪",
+          "role": "stakeholder",
+          "presentation": "excerpt",
+          "text": "礼盒设计靠一个人做不完，得跟别的团队一起做。"
+        },
+        {
+          "kind": "text",
+          "text": "做陶艺的徐本雪找来附近几家农场。礼盒里要装的，是村里的家禽、蔬菜和水果，做好了一起放到网上卖。",
+          "sourceIds": [
+            "village"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "village"
+          ]
+        },
+        {
+          "detailIndex": 1,
+          "sourceIds": [
+            "village"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "village"
+      ],
+      "freshnessSourceId": "village",
+      "selectionReason": "由陶艺师讲清一家工坊如何与农场合作。",
+      "voices": [
+        {
+          "sourceId": "village",
+          "speaker": "陶艺工坊主理人徐本雪",
+          "role": "stakeholder",
+          "presentation": "excerpt",
+          "text": "礼盒设计靠一个人做不完，得跟别的团队一起做。",
+          "angle": "以一张订单解释小店联合经营"
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "title": "济滨高铁首发，镜头朝着车窗",
+      "section": "今日焦点",
+      "format": "visual",
+      "source": "中新社",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.chinanews.com.cn/tp/2026/12-26/10755311.shtml",
+      "time": "2026-12-26 18:41（北京时间）",
+      "details": [
+        "济滨高铁开通。车里有人展示博兴草柳编，另一位旅客举起手机，镜头对着贴了窗花的车窗。"
+      ],
+      "blocks": [
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/2-6.jpg",
+            "alt": "一位乘客举起手机，从车厢过道拍摄首发列车的窗户",
+            "caption": "12 月 26 日，滨州出发的首发列车上。周艺伟 摄",
+            "relevance": "从乘客身后能看到她如何取景。",
+            "kind": "original",
+            "sourceUrl": "https://www.chinanews.com.cn/tp/2026/12-26/10755311.shtml",
+            "originalUrl": "https://i2.chinanews.com.cn/simg/ypt/2026/261226/ba29cbcc-66bc-4fe8-87bc-b75ea148c81a_zsite.JPG",
+            "width": 700,
+            "height": 466
+          }
+        },
+        {
+          "kind": "text",
+          "text": "济滨高铁开通。车里有人展示博兴草柳编，另一位旅客举起手机，镜头对着贴了窗花的车窗。",
+          "sourceIds": [
+            "first"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "first"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "first"
+      ],
+      "freshnessSourceId": "first",
+      "selectionReason": "让乘客自己拍车窗的细节接住前文的回家线路。"
+    },
+    {
+      "id": "ukraine",
+      "title": "停火结束，基辅再遭导弹袭击",
+      "section": "世界与新知",
+      "format": "standard",
+      "source": "BBC News",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "time": "2026-12-26 05:14（北京时间）",
+      "details": [
+        "据 BBC 报道，为期两天的停火在当地时间周五夜间结束。乌克兰官员称，基辅随后遭到导弹袭击，部分城区停水。南部城市扎波罗热一栋九层住宅楼也遭袭，报道说有 5 人受伤。俄罗斯国防部称拦截了 87 架乌方无人机。"
+      ],
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "据 BBC 报道，为期两天的停火在当地时间周五夜间结束。乌克兰官员称，基辅随后遭到导弹袭击，部分城区停水。南部城市扎波罗热一栋九层住宅楼也遭袭，报道说有 5 人受伤。俄罗斯国防部称拦截了 87 架乌方无人机。",
+          "sourceIds": [
+            "ukraine"
+          ]
+        },
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/30-0.jpg",
+            "alt": "一栋住宅的上层窗户冒出火光和浓烟，多处玻璃碎裂",
+            "caption": "扎波罗热一栋九层住宅楼。扎波罗热州军事行政部门供图，经 BBC 刊载",
+            "relevance": "区分这张图所在的扎波罗热与正文提到的基辅。",
+            "kind": "original",
+            "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+            "originalUrl": "https://ichef.bbci.co.uk/ace/standard/729/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+            "width": 729,
+            "height": 409
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "ukraine"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "ukraine"
+      ],
+      "freshnessSourceId": "ukraine",
+      "selectionReason": "分清基辅的通报和扎波罗热的画面。"
+    },
+    {
+      "id": "press",
+      "title": "巴基斯坦禁止半岛电视台在境内运营",
+      "section": "世界与新知",
+      "format": "standard",
+      "source": "BBC News",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+      "time": "2026-12-26 15:05（北京时间）",
+      "details": [
+        "BBC 记者 Jessica Lamb 在同一篇报道中记录了双方的说法。"
+      ],
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "BBC 记者 Jessica Lamb 在同一篇报道中记录了双方的说法。",
+          "sourceIds": [
+            "press"
+          ]
+        },
+        {
+          "kind": "quote",
+          "sourceId": "press",
+          "speaker": "巴基斯坦方面",
+          "role": "official",
+          "presentation": "paraphrase",
+          "text": "当局称这家媒体没有满足监管要求。信息部门还批评了它对本月一次矿业项目遇袭事件的报道。"
+        },
+        {
+          "kind": "quote",
+          "sourceId": "press",
+          "speaker": "半岛电视台",
+          "role": "stakeholder",
+          "presentation": "translation",
+          "text": "这次严重升级损害了新闻自由和新闻工作的独立性。"
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "press"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "press"
+      ],
+      "freshnessSourceId": "press",
+      "selectionReason": "保留监管方与媒体双方说法，标明共同采访来源。",
+      "voices": [
+        {
+          "sourceId": "press",
+          "speaker": "巴基斯坦方面",
+          "role": "official",
+          "presentation": "paraphrase",
+          "text": "当局称这家媒体没有满足监管要求。信息部门还批评了它对本月一次矿业项目遇袭事件的报道。",
+          "angle": "监管部门对禁令的解释"
+        },
+        {
+          "sourceId": "press",
+          "speaker": "半岛电视台",
+          "role": "stakeholder",
+          "presentation": "translation",
+          "text": "这次严重升级损害了新闻自由和新闻工作的独立性。",
+          "angle": "被禁媒体的公开反对"
+        }
+      ]
+    },
+    {
+      "id": "books",
+      "title": "订十万种书，每种只要一本",
+      "section": "值得细读",
+      "format": "feature",
+      "source": "澎湃新闻",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.thepaper.cn/newsDetail_forward_34785703",
+      "time": "长期阅读 · 2026-12-25 16:42（北京时间）",
+      "labels": [
+        "长期阅读"
+      ],
+      "details": [
+        "韩国教保文库接到过一类古怪的询价。对方想要的韩文书最多有十万种，每种却只买一本。书送到谁手里、用来做什么，说不清。书店没有接单。",
+        "另一条线索来自货运记录。澎湃新闻记者秦盛梳理了外媒追踪的 31 批书，运抵美国的总重量约 851 吨。收货方是一家为 Anthropic 采购图书的二手书商。这个重量说明书运了多少，单凭它不能确定哪些书进了模型。",
+        "有的书要先切掉书脊，逐页扫描，把图像和可检索的文字存入一份文件，纸本随即销毁。"
+      ],
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "韩国教保文库接到过一类古怪的询价。对方想要的韩文书最多有十万种，每种却只买一本。书送到谁手里、用来做什么，说不清。书店没有接单。",
+          "sourceIds": [
+            "books"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "另一条线索来自货运记录。澎湃新闻记者秦盛梳理了外媒追踪的 31 批书，运抵美国的总重量约 851 吨。收货方是一家为 Anthropic 采购图书的二手书商。这个重量说明书运了多少，单凭它不能确定哪些书进了模型。",
+          "sourceIds": [
+            "books"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "有的书要先切掉书脊，逐页扫描，把图像和可检索的文字存入一份文件，纸本随即销毁。",
+          "sourceIds": [
+            "books"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "books"
+          ]
+        },
+        {
+          "detailIndex": 1,
+          "sourceIds": [
+            "books"
+          ]
+        },
+        {
+          "detailIndex": 2,
+          "sourceIds": [
+            "books"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "books"
+      ],
+      "freshnessSourceId": "books",
+      "selectionReason": "从异常订单追到运输记录，辨明估算与可核实的边界。",
+      "recommendation": "从书店拒绝的订单，读到法院文件里的扫描工序。留意哪些买家有记录可查，哪些还只是书商的猜测。"
+    },
+    {
+      "id": "liaozhai",
+      "title": "蒲松龄笔下的霍女，怎么变成了纸人？",
+      "section": "值得细读",
+      "format": "feature",
+      "source": "澎湃新闻",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://m.thepaper.cn/newsDetail_forward_34780680",
+      "time": "2026-12-26 15:35（北京时间）",
+      "details": [
+        "《霍女》里，蒲松龄没告诉读者，这个接连走进三户人家的女子到底从哪儿来。短片把「霍」换成「祸」，又给她安排了一个来历。她由纸人变成，得吸取人的生气，才能保住这副模样。",
+        "到这里，原著和短片已经岔开了。创作者「古卷残灯」还让她走进另一篇《瘦马》，让原本分属两个故事的女人一起过日子。"
+      ],
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "《霍女》里，蒲松龄没告诉读者，这个接连走进三户人家的女子到底从哪儿来。短片把「霍」换成「祸」，又给她安排了一个来历。她由纸人变成，得吸取人的生气，才能保住这副模样。",
+          "sourceIds": [
+            "liaozhai"
+          ]
+        },
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/m3.jpg",
+            "alt": "动画里的女子坐在妆台旁，手摸着脸上的裂纹",
+            "caption": "《祸女》片段。画面引自澎湃新闻高丹的报道",
+            "relevance": "用人物脸上的纸面裂纹辨认改编增添的设定。",
+            "kind": "screenshot",
+            "sourceUrl": "https://m.thepaper.cn/newsDetail_forward_34780680",
+            "originalUrl": "https://imgpai.thepaper.cn/newpai/image/media/1798125862000_wJMRz8_1798125873415.jpg?x-oss-process=image/resize,w_1024",
+            "width": 1024,
+            "height": 461
+          }
+        },
+        {
+          "kind": "text",
+          "text": "到这里，原著和短片已经岔开了。创作者「古卷残灯」还让她走进另一篇《瘦马》，让原本分属两个故事的女人一起过日子。",
+          "sourceIds": [
+            "liaozhai"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "liaozhai"
+          ]
+        },
+        {
+          "detailIndex": 1,
+          "sourceIds": [
+            "liaozhai"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "liaozhai"
+      ],
+      "freshnessSourceId": "liaozhai",
+      "selectionReason": "从一处改名追到跨篇改编，比较原作与动画。",
+      "recommendation": "高丹把原作、短片和创作者写在片尾的改编心得放在一起读。可以从《霍女》这一处改名，看编剧把哪些空白填上了。"
+    },
+    {
+      "id": "tv",
+      "title": "高城摔了扫把，导演一直没喊停",
+      "section": "世界与新知",
+      "format": "standard",
+      "source": "中国新闻网",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.chinanews.com.cn/cul/2026/12-26/10755235.shtml",
+      "time": "2026-12-26 15:33（北京时间）",
+      "details": [
+        "《士兵突击》播出二十年。张国强回忆，他到剧组拍的第一场戏是给新兵讲话。导演康洪雷觉得他演得不像军长的儿子，差点换人。",
+        "他记得，后来大家从七连住的那栋楼里走出来，带头鼓掌的人就是康洪雷。"
+      ],
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "《士兵突击》播出二十年。张国强回忆，他到剧组拍的第一场戏是给新兵讲话。导演康洪雷觉得他演得不像军长的儿子，差点换人。",
+          "sourceIds": [
+            "tv"
+          ]
+        },
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/tv.jpg",
+            "alt": "院子里，高城面对穿军装的许三多说话",
+            "caption": "钢七连整编后，高城和许三多留守营房。电视剧《士兵突击》画面，引自中新网",
+            "relevance": "核对演员所谈的留守营房对手戏。",
+            "kind": "screenshot",
+            "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-26/10755235.shtml",
+            "originalUrl": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/24/0674bdc12d0f42a9b0f4967053d0a053.jpg",
+            "width": 700,
+            "height": 389
+          }
+        },
+        {
+          "kind": "quote",
+          "sourceId": "tv",
+          "speaker": "高城的扮演者张国强",
+          "role": "stakeholder",
+          "presentation": "excerpt",
+          "text": "机器架在远处，康洪雷导演15分钟没喊停。"
+        },
+        {
+          "kind": "text",
+          "text": "他记得，后来大家从七连住的那栋楼里走出来，带头鼓掌的人就是康洪雷。",
+          "sourceIds": [
+            "tv"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "tv"
+          ]
+        },
+        {
+          "detailIndex": 1,
+          "sourceIds": [
+            "tv"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "tv"
+      ],
+      "freshnessSourceId": "tv",
+      "selectionReason": "回到演员的回忆，确认是剧中对手戏的画面。",
+      "voices": [
+        {
+          "sourceId": "tv",
+          "speaker": "高城的扮演者张国强",
+          "role": "stakeholder",
+          "presentation": "excerpt",
+          "text": "机器架在远处，康洪雷导演15分钟没喊停。",
+          "angle": "演员回忆这段戏的拍摄时长"
+        }
+      ]
+    },
+    {
+      "id": "star",
+      "title": "这棵树上的彩灯，是一群年轻的恒星",
+      "section": "世界与新知",
+      "format": "visual",
+      "source": "BBC News",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+      "time": "长期阅读 · 2026-12-24 22:22（北京时间）",
+      "labels": [
+        "长期阅读"
+      ],
+      "details": [
+        "离地球约 2500 光年的 NGC 2264，藏在麒麟座。图上那些蓝色、粉色的亮点，是钱德拉天文台探测到的年轻恒星发出的 X 射线。要让肉眼看见它们，研究人员给这些信号配上了颜色。"
+      ],
+      "blocks": [
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/45-0.jpg",
+            "alt": "绿色的星际气体和尘埃勾出树形，蓝色和粉色光点散在其中",
+            "caption": "NGC 2264 星团，伪彩色合成。NASA / CXC / SAO / B. Meincke / L. Frattare，经 BBC 刊载",
+            "relevance": "对应文中解释的可见光以外的信号与图上光点。",
+            "kind": "original",
+            "sourceUrl": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+            "originalUrl": "https://ichef.bbci.co.uk/ace/standard/863/cpsprodpb/8a56/live/f08bc310-ff94-11f1-83aa-1be806eb3ef7.jpg",
+            "width": 863,
+            "height": 1282
+          }
+        },
+        {
+          "kind": "text",
+          "text": "离地球约 2500 光年的 NGC 2264，藏在麒麟座。图上那些蓝色、粉色的亮点，是钱德拉天文台探测到的年轻恒星发出的 X 射线。要让肉眼看见它们，研究人员给这些信号配上了颜色。",
+          "sourceIds": [
+            "star"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "star"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "star"
+      ],
+      "freshnessSourceId": "star",
+      "selectionReason": "用星团的实际观测合成图解释颜色。"
+    },
+    {
+      "id": "dim-sum",
+      "title": "做点心的师傅，最怕包烧卖",
+      "section": "人物、自然与轻读",
+      "format": "standard",
+      "source": "中国新闻网",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.chinanews.com.cn/sh/2026/12-26/10755323.shtml",
+      "time": "2026-12-26 18:22（北京时间）",
+      "details": [
+        "梅安利当学徒，要赶早茶，凌晨三四点就得到岗。厨房里摆着几大盆馅，等他一只一只包完。",
+        "后来他在广州越秀开店，沿用父亲旧时大排档的名字，叫永利。现在店里常做的点心有七八十种，干蒸烧卖也在里面。"
+      ],
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "梅安利当学徒，要赶早茶，凌晨三四点就得到岗。厨房里摆着几大盆馅，等他一只一只包完。",
+          "sourceIds": [
+            "dim-sum"
+          ]
+        },
+        {
+          "kind": "quote",
+          "sourceId": "dim-sum",
+          "speaker": "广州厨师梅安利",
+          "role": "stakeholder",
+          "presentation": "excerpt",
+          "text": "我最怕的就是做点心，尤其是干蒸烧卖类"
+        },
+        {
+          "kind": "text",
+          "text": "后来他在广州越秀开店，沿用父亲旧时大排档的名字，叫永利。现在店里常做的点心有七八十种，干蒸烧卖也在里面。",
+          "sourceIds": [
+            "dim-sum"
+          ]
+        },
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/11-1.jpg",
+            "alt": "盘子里三只金黄色的糖沙翁，表面裹着一层砂糖",
+            "caption": "同一家店的糖沙翁。12 月 11 日，李晓春 摄",
+            "relevance": "形状和糖粒是这种怀旧点心的辨认细节，图注明确不把它当烧卖。",
+            "kind": "original",
+            "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-26/10755323.shtml",
+            "originalUrl": "https://i2.chinanews.com.cn/simg/ypt/2026/261226/53baafa8-0e07-4ac9-b205-f93c100482ae_zsite.jpg",
+            "width": 700,
+            "height": 525
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "dim-sum"
+          ]
+        },
+        {
+          "detailIndex": 1,
+          "sourceIds": [
+            "dim-sum"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "dim-sum"
+      ],
+      "freshnessSourceId": "dim-sum",
+      "selectionReason": "分清报道时点与拍摄日期，找厨师对重复劳动的短引。",
+      "voices": [
+        {
+          "sourceId": "dim-sum",
+          "speaker": "广州厨师梅安利",
+          "role": "stakeholder",
+          "presentation": "excerpt",
+          "text": "我最怕的就是做点心，尤其是干蒸烧卖类",
+          "angle": "点心师学徒时期最怕的工序"
+        }
+      ]
+    },
+    {
+      "id": "dogs",
+      "title": "德里有 64 位候选者，全是狗",
+      "section": "人物、自然与轻读",
+      "format": "visual",
+      "source": "BBC News",
+      "sourceType": "报道",
+      "sourceKind": "media-report",
+      "href": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
+      "time": "2026-12-26 10:46（北京时间）",
+      "details": [
+        "BBC 回看印度这一年的网络趣事。德里有人想选出全城最圆润的狗，结果 64 只狗参选，有了竞选海报，还有人忙着替各自的候选者拉票。"
+      ],
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "BBC 回看印度这一年的网络趣事。德里有人想选出全城最圆润的狗，结果 64 只狗参选，有了竞选海报，还有人忙着替各自的候选者拉票。",
+          "sourceIds": [
+            "dogs"
+          ]
+        },
+        {
+          "kind": "image",
+          "image": {
+            "path": "/images/20261226/51-2.png",
+            "alt": "三只参选犬的照片并排，左边长毛犬眯着眼，中间黑白犬吐着舌头，右边棕犬回头看",
+            "caption": "德里胖狗大赛。fatdogsofdelhi / Instagram，经 BBC 刊载",
+            "relevance": "同框的三个表情让读者自己选。",
+            "kind": "original",
+            "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
+            "originalUrl": "https://ichef.bbci.co.uk/ace/standard/999/cpsprodpb/f51f/live/f3052440-bbf8-11f1-a430-4d16ee157c41.png",
+            "width": 999,
+            "height": 562
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "detailIndex": 0,
+          "sourceIds": [
+            "dogs"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "dogs"
+      ],
+      "freshnessSourceId": "dogs",
+      "selectionReason": "以照片和投票玩法结束。"
+    }
+  ],
+  "newsroom": {
+    "version": 1,
+    "observations": [
+      {
+        "platform": "中新网",
+        "url": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "kind": "feed",
+        "status": "read",
+        "observedAt": "2026-12-26T11:19:47.484755+00:00",
+        "evidence": "RSS 候选，原页尚未读取",
+        "id": "observation-1"
+      },
+      {
+        "platform": "BBC",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "kind": "feed",
+        "status": "read",
+        "observedAt": "2026-12-26T11:19:50.623231+00:00",
+        "evidence": "RSS 候选，原页尚未读取",
+        "id": "observation-2"
+      },
+      {
+        "platform": "nasa",
+        "url": "https://www.nasa.gov/feed/",
+        "kind": "feed",
+        "status": "failed",
+        "observedAt": "2026-12-26T11:19:47.484291+00:00",
+        "evidence": "XML entity declarations are not accepted",
+        "id": "observation-3"
+      },
+      {
+        "platform": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755270.shtml",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T11:22:21.930Z",
+        "evidence": "新成昆铁路四周年，四川段四年累计发送旅客逾8500万人次。",
+        "id": "observation-4"
+      },
+      {
+        "platform": "重庆市地震局",
+        "url": "https://www.cqdzj.gov.cn/eq_content.php?id=26538&indexid=19&page=1&typeid=259",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T19:27:00+08:00",
+        "evidence": "06:55 泸县地震，目录记录为 M3.9。",
+        "id": "observation-5"
+      },
+      {
+        "platform": "微博",
+        "url": "https://www.sina.cn/news/detail/5380420486564071.html",
+        "kind": "community",
+        "status": "read",
+        "observedAt": "2026-12-26T11:25:21.369Z",
+        "evidence": "16:58 自动测定约4.6级，要求以正式速报为准。",
+        "id": "observation-6"
+      },
+      {
+        "platform": "新浪新闻",
+        "url": "https://news.sina.com.cn/c/2026-12-26/doc-inkfnesf6416990.shtml",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T19:27:00+08:00",
+        "evidence": "泸县16:58正式测定4.5级，深度10千米。",
+        "id": "observation-7"
+      },
+      {
+        "platform": "澎湃号",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34793153",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T19:27:00+08:00",
+        "evidence": "报道所附评论截图里，龙马潭区、重庆南岸区等地的用户描述了震感。",
+        "id": "observation-8"
+      },
+      {
+        "platform": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755312.shtml",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T11:22:18.327Z",
+        "evidence": "截至11时浙江99条水上客运航线停航。",
+        "id": "observation-9"
+      },
+      {
+        "platform": "IT之家",
+        "url": "https://www.ithome.com/1/047/883.htm",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T19:27:00+08:00",
+        "evidence": "2.3.8 版更名，登录页扫码提示也有变化。",
+        "id": "observation-10"
+      },
+      {
+        "platform": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755327.shtml",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T11:22:16.737Z",
+        "evidence": "18名青年主理人经营9种业态，陶艺工坊和几家农场合作做礼盒。",
+        "id": "observation-11"
+      },
+      {
+        "platform": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755311.shtml",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T11:22:14.143Z",
+        "evidence": "滨州站的首发列车G7000次，车上展示草柳编等工艺。",
+        "id": "observation-12"
+      },
+      {
+        "platform": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T11:22:23.296Z",
+        "evidence": "停火结束后基辅等地再次遇袭，扎波罗热居民楼受损。",
+        "id": "observation-13"
+      },
+      {
+        "platform": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T11:25:27.074Z",
+        "evidence": "巴基斯坦方面提及监管要求，半岛电视台要求撤回禁令。",
+        "id": "observation-14"
+      },
+      {
+        "platform": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34785703",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T19:27:00+08:00",
+        "evidence": "受访书商的询价单与31批运输记录是两类证据。",
+        "id": "observation-15"
+      },
+      {
+        "platform": "澎湃新闻",
+        "url": "https://m.thepaper.cn/newsDetail_forward_34780680",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T19:27:00+08:00",
+        "evidence": "改编版把霍女写成纸人，又把她放进另一篇《瘦马》。",
+        "id": "observation-16"
+      },
+      {
+        "platform": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755235.shtml",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T11:25:25.779Z",
+        "evidence": "张国强回忆第一次演高城和整编后那场戏，导演态度发生变化。",
+        "id": "observation-17"
+      },
+      {
+        "platform": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T11:22:35.387Z",
+        "evidence": "钱德拉望远镜的X射线数据参与绘制NGC 2264，彩点是年轻恒星。",
+        "id": "observation-18"
+      },
+      {
+        "platform": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755323.shtml",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T11:22:33.667Z",
+        "evidence": "梅安利说，学徒时最怕包干蒸烧卖。永利招牌沿自父亲的大排档。",
+        "id": "observation-19"
+      },
+      {
+        "platform": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
+        "kind": "topic-search",
+        "status": "read",
+        "observedAt": "2026-12-26T11:22:27.214Z",
+        "evidence": "年度网络观察提到德里一场有64只候选狗的选举。",
+        "id": "observation-20"
+      },
+      {
+        "platform": "微博",
+        "url": "https://s.weibo.com/top/summary",
+        "kind": "ranking",
+        "status": "read",
+        "observedAt": "2026-12-26T19:21:35+08:00",
+        "evidence": "四川泸州地震，本次榜单可见第7位",
+        "id": "observation-21",
+        "rank": 7
+      },
+      {
+        "platform": "微博",
+        "url": "https://s.weibo.com/top/summary",
+        "kind": "ranking",
+        "status": "read",
+        "observedAt": "2026-12-26T19:21:35+08:00",
+        "evidence": "重庆震感，本次榜单可见第39位",
+        "id": "observation-22",
+        "rank": 39
+      },
+      {
+        "platform": "微博",
+        "url": "https://s.weibo.com/top/summary",
+        "kind": "ranking",
+        "status": "read",
+        "observedAt": "2026-12-26T19:21:35+08:00",
+        "evidence": "个人所得税APP更名个人税费，本次榜单可见第20位",
+        "id": "observation-23",
+        "rank": 20
+      },
+      {
+        "platform": "微博",
+        "url": "https://s.weibo.com/top/summary",
+        "kind": "ranking",
+        "status": "read",
+        "observedAt": "2026-12-26T19:21:35+08:00",
+        "evidence": "美国一AI公司囤了850吨实体书，本次榜单可见第40位",
+        "id": "observation-24",
+        "rank": 40
+      },
+      {
+        "platform": "百度",
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "kind": "ranking",
+        "status": "read",
+        "observedAt": "2026-12-26T19:21:02+08:00",
+        "evidence": "四川泸州市发生4.5级地震，本次榜单可见第1位",
+        "id": "observation-25",
+        "rank": 1
+      },
+      {
+        "platform": "百度",
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "kind": "ranking",
+        "status": "read",
+        "observedAt": "2026-12-26T19:21:02+08:00",
+        "evidence": "要升温了！明起寒潮影响趋于结束，本次榜单可见第2位",
+        "id": "observation-26",
+        "rank": 2
+      },
+      {
+        "platform": "百度",
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "kind": "ranking",
+        "status": "read",
+        "observedAt": "2026-12-26T19:21:02+08:00",
+        "evidence": "这部老剧 凭什么火了20年，本次榜单可见第4位",
+        "id": "observation-27",
+        "rank": 4
+      },
+      {
+        "platform": "百度",
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "kind": "ranking",
+        "status": "read",
+        "observedAt": "2026-12-26T19:21:02+08:00",
+        "evidence": "“聊斋学”正在短视频平台上形成，本次榜单可见第9位",
+        "id": "observation-28",
+        "rank": 9
+      },
+      {
+        "platform": "知乎",
+        "url": "https://www.zhihu.com/hot",
+        "kind": "ranking",
+        "status": "failed",
+        "observedAt": "2026-12-26T19:21:02+08:00",
+        "evidence": "公开页面本次无法读取",
+        "id": "observation-29"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "4008c831c4375a01",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755319.shtml",
+        "title": "广西戏剧院彩调剧团把“七十年”唱给观众听",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:43:26 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "450cb22dd9ed3cc1",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-26/10755329.shtml",
+        "title": "智利侨界连续13年举办圣诞新年慈善午宴",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:42:04 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "04b338a0cff5fa66",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755311.shtml",
+        "title": "济滨高铁开通运营 山东高铁运营里程重回中国首位",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:41:56 +0800",
+        "observationIds": [
+          "observation-1",
+          "observation-12"
+        ]
+      },
+      {
+        "id": "21ee18036eac4834",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755315.shtml",
+        "title": "长白山历史博物馆开馆",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:40:05 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "689cd0d7cdd6712e",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755328.shtml",
+        "title": "武夷山林“酿”出新滋味：小蜂箱里的生态致富经",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:36:33 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "4e1bbb199f2ed5fc",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755313.shtml",
+        "title": "吉林长白山：“冰心玫瑰”冬日绽放",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:36:21 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "3e99bf7e1b840cb2",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755318.shtml",
+        "title": "云南省级重大项目年度计划投资完成率超100%",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:25:09 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "17ca9da091550398",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755326.shtml",
+        "title": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:24:37 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "d16e2f4a85955624",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
+        "title": "“票根经济”带热全域消费 江苏盱眙滑雪场开板",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:23:38 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "d713ea85821e6f2d",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755322.shtml",
+        "title": "第十三届北京市民快乐冰雪季系列活动冰雪嘉年华启动",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:23:00 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "a3b269ba1fff8686",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755327.shtml",
+        "title": "（走进中国乡村）“一人公司”进村 安徽“00后”村庄长出创客新生态",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:22:30 +0800",
+        "observationIds": [
+          "observation-1",
+          "observation-11"
+        ]
+      },
+      {
+        "id": "514902e44a2293d6",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755323.shtml",
+        "title": "台山籍“青年厨神”梅安利：以传统粤菜守住父辈招牌",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:22:00 +0800",
+        "observationIds": [
+          "observation-1",
+          "observation-19"
+        ]
+      },
+      {
+        "id": "6b2ecdd77fe9aefa",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755314.shtml",
+        "title": "第三届京津冀冬季文化旅游季在天津蓟州启幕 30项活动激活冰雪“热经济”",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:21:10 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "71f492dff0774563",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755321.shtml",
+        "title": "千年辽瓷归藏黄龙府 迎海内外宾朋品读北疆历史",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:21:00 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "11bddfec8daf83b2",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755316.shtml",
+        "title": "湖南东安以传统节令美食激活县域特色产业链",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:20:04 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "679306a164dc0754",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755312.shtml",
+        "title": "冷空气致浙江99条水上客运航线停航",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:19:40 +0800",
+        "observationIds": [
+          "observation-1",
+          "observation-9"
+        ]
+      },
+      {
+        "id": "7d49aad415c3fce3",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755324.shtml",
+        "title": "中国华南地区最长公路隧道建成通车",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:19:00 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "e00cf0fb31ae738b",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214929.shtml",
+        "title": "民众在国家博物馆争睹回归文物",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:16:18 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "eb98c8d07bbff582",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214939.shtml",
+        "title": "中国华南地区最长公路隧道建成通车",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:15:20 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "ad90c5d12b1cfa36",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755310.shtml",
+        "title": "山西晋中：47项冰雪赛事联动 激活冬季文旅“热效应”",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:11:32 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "f05f8737c18fc58c",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-26/10755305.shtml",
+        "title": "东西问丨彭靖：《伟大的长征》为何如此出彩？外国传教士洞见真实的长征",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:01:57 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "a05d1a8db5ed0886",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755306.shtml",
+        "title": "书香与年味相融 北京东城区“阅迎新”实体书店系列文化活动启幕",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:00:57 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "70f095d51b8cd676",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755308.shtml",
+        "title": "海拔4400米的新房里，罗布卓成将迎来第一个新年",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 18:00:05 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "a959952fa3155599",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755293.shtml",
+        "title": "全国大众滑雪技术达标赛（宁夏站）开赛",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 17:55:11 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "d51a534521e61d48",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-26/10755263.shtml",
+        "title": "香港教育大学交流团参访“世界第一高桥”",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 17:49:08 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "57e29fc2837f428b",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755303.shtml",
+        "title": "【天路长歌】图说西藏——川藏公路建成通车72周年",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 17:40:06 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "a815c2df1c0ccb56",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755270.shtml",
+        "title": "新成昆铁路全线开通运营4年 四川段发送旅客超8500万人次",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 17:37:56 +0800",
+        "observationIds": [
+          "observation-1",
+          "observation-4"
+        ]
+      },
+      {
+        "id": "291244f1c3c0819d",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755290.shtml",
+        "title": "青藏高原首个国家中医区域医疗中心开诊",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 17:36:33 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "f1780f37a9a8d39a",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755302.shtml",
+        "title": "日本新版“安保三文件”的三重危险转向（环球热点）",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 17:36:11 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "0f133005bd9bc24a",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755289.shtml",
+        "title": "南京“草场门刘若英”：以艺术激活汉字 用诗意联结丝路",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 17:36:03 +0800",
+        "observationIds": [
+          "observation-1"
+        ]
+      },
+      {
+        "id": "bf30bb78a57ce90b",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_campaign=rss&at_medium=RSS",
+        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 09:35:19 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "dfcfca247931e52a",
+        "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_campaign=rss&at_medium=RSS",
+        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 08:34:20 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "3c6ebb757679df70",
+        "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_campaign=rss&at_medium=RSS",
+        "title": "Japan's defence minister admits failures over soldier's death",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 05:10:00 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "a3031054e820183e",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_campaign=rss&at_medium=RSS",
+        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "evidenceKind": "feed",
+        "timeEvidence": "Fri, 25 Dec 2026 21:15:05 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "90b1fabcb0bdf448",
+        "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_campaign=rss&at_medium=RSS",
+        "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+        "evidenceKind": "feed",
+        "timeEvidence": "Fri, 25 Dec 2026 00:22:28 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "f73bb7b7286b561d",
+        "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_campaign=rss&at_medium=RSS",
+        "title": "Bruce Willis' wife calls for US dementia registry",
+        "evidenceKind": "feed",
+        "timeEvidence": "Fri, 25 Dec 2026 21:01:04 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "15b19f5c5ccd149b",
+        "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_campaign=rss&at_medium=RSS",
+        "title": "Harry Potter fans and critics give their verdicts on new TV show",
+        "evidenceKind": "feed",
+        "timeEvidence": "Fri, 25 Dec 2026 17:42:42 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "d2b2e10473d72bee",
+        "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_campaign=rss&at_medium=RSS",
+        "title": "Al Jazeera network banned from operating in Pakistan",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 07:05:51 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "e0e9d52db2d61d16",
+        "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_campaign=rss&at_medium=RSS",
+        "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 05:23:39 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "110388e7922731dd",
+        "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_campaign=rss&at_medium=RSS",
+        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "evidenceKind": "feed",
+        "timeEvidence": "Fri, 25 Dec 2026 19:26:38 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "fcdba1c2bc00c148",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_campaign=rss&at_medium=RSS",
+        "title": "China warns of global economic chaos over US chip law",
+        "evidenceKind": "feed",
+        "timeEvidence": "Fri, 25 Dec 2026 14:01:20 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "6e704e2e68876834",
+        "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_campaign=rss&at_medium=RSS",
+        "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+        "evidenceKind": "feed",
+        "timeEvidence": "Fri, 25 Dec 2026 16:09:00 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "8ce1f5b193c7bdf4",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_campaign=rss&at_medium=RSS",
+        "title": "DR Congo floods kill at least 115 in Kinshasa",
+        "evidenceKind": "feed",
+        "timeEvidence": "Thu, 24 Dec 2026 23:14:26 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "2c03e0d5b744e52f",
+        "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS",
+        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+        "evidenceKind": "feed",
+        "timeEvidence": "Thu, 24 Dec 2026 20:54:43 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "eb0a32e88c9afcd7",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS",
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "evidenceKind": "feed",
+        "timeEvidence": "Thu, 24 Dec 2026 16:40:54 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "3cdba187a91aba4d",
+        "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_campaign=rss&at_medium=RSS",
+        "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+        "evidenceKind": "feed",
+        "timeEvidence": "Thu, 24 Dec 2026 14:22:48 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "b0c9fe42a09cd175",
+        "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_campaign=rss&at_medium=RSS",
+        "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "evidenceKind": "feed",
+        "timeEvidence": "Thu, 24 Dec 2026 15:31:12 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "0f5680de6aed0b70",
+        "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_campaign=rss&at_medium=RSS",
+        "title": "Rescuers search for survivors after deadly Ecuador landslides",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 03:50:18 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "eb6faa6a4d0ce34a",
+        "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_campaign=rss&at_medium=RSS",
+        "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+        "evidenceKind": "feed",
+        "timeEvidence": "Thu, 24 Dec 2026 19:53:56 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "2e78997a3449709e",
+        "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_campaign=rss&at_medium=RSS",
+        "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+        "evidenceKind": "feed",
+        "timeEvidence": "Thu, 24 Dec 2026 22:55:49 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "eb783c07e33c4ee4",
+        "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_campaign=rss&at_medium=RSS",
+        "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+        "evidenceKind": "feed",
+        "timeEvidence": "Thu, 24 Dec 2026 17:33:06 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "649b26c52808dd68",
+        "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_campaign=rss&at_medium=RSS",
+        "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+        "evidenceKind": "feed",
+        "timeEvidence": "Sat, 26 Dec 2026 02:46:24 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "4970f64a6d157951",
+        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_campaign=rss&at_medium=RSS",
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "evidenceKind": "feed",
+        "timeEvidence": "Fri, 25 Dec 2026 14:55:53 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "202df5a366785c52",
+        "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_campaign=rss&at_medium=RSS",
+        "title": "The Nairobi roundabout home to 50 churches",
+        "evidenceKind": "feed",
+        "timeEvidence": "Fri, 25 Dec 2026 00:09:13 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "853100b28ab9b972",
+        "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_campaign=rss&at_medium=RSS",
+        "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+        "evidenceKind": "feed",
+        "timeEvidence": "Fri, 25 Dec 2026 00:02:53 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "854f1a944ffe2228",
+        "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_campaign=rss&at_medium=RSS",
+        "title": "The doctor taking on India's healthcare giants to save children",
+        "evidenceKind": "feed",
+        "timeEvidence": "Wed, 23 Dec 2026 22:54:43 GMT",
+        "observationIds": [
+          "observation-2"
+        ]
+      },
+      {
+        "id": "58d1c5b16d351c8e",
+        "url": "https://www.cqdzj.gov.cn/eq_content.php?id=26538&indexid=19&page=1&typeid=259",
+        "title": "06:55 泸县地震，目录记录为 M3.9。",
+        "evidenceKind": "page",
+        "timeEvidence": "原页 26 日 08:02（北京时间）",
+        "observationIds": [
+          "observation-5"
+        ]
+      },
+      {
+        "id": "429bc4b9d1384181",
+        "url": "https://www.sina.cn/news/detail/5380420486564071.html",
+        "title": "16:58 自动测定约4.6级，要求以正式速报为准。",
+        "evidenceKind": "page",
+        "timeEvidence": "原页 26 日 17:01:10（北京时间）",
+        "observationIds": [
+          "observation-6"
+        ]
+      },
+      {
+        "id": "fb0769818d02fb69",
+        "url": "https://news.sina.com.cn/c/2026-12-26/doc-inkfnesf6416990.shtml",
+        "title": "泸县16:58正式测定4.5级，深度10千米。",
+        "evidenceKind": "page",
+        "timeEvidence": "原页 26 日 17:09（北京时间）",
+        "observationIds": [
+          "observation-7"
+        ]
+      },
+      {
+        "id": "ae8fdf72b0b27936",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34793153",
+        "title": "报道所附评论截图里，龙马潭区、重庆南岸区等地的用户描述了震感。",
+        "evidenceKind": "page",
+        "timeEvidence": "原页 26 日 17:30（北京时间）",
+        "observationIds": [
+          "observation-8"
+        ]
+      },
+      {
+        "id": "c68afaa4432e2e4c",
+        "url": "https://www.ithome.com/1/047/883.htm",
+        "title": "2.3.8 版更名，登录页扫码提示也有变化。",
+        "evidenceKind": "page",
+        "timeEvidence": "原页 26 日 14:46:30（北京时间）",
+        "observationIds": [
+          "observation-10"
+        ]
+      },
+      {
+        "id": "04dbb16c90e8cf45",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+        "title": "停火结束后基辅等地再次遇袭，扎波罗热居民楼受损。",
+        "evidenceKind": "page",
+        "timeEvidence": "报道 Published 时间 2026-12-25T21:14:34.173Z，北京时间 26 日 05:14",
+        "observationIds": [
+          "observation-13"
+        ]
+      },
+      {
+        "id": "f6bf7f2272b83ad6",
+        "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+        "title": "巴基斯坦方面提及监管要求，半岛电视台要求撤回禁令。",
+        "evidenceKind": "page",
+        "timeEvidence": "报道 Published 时间 2026-12-26T07:05:51.444Z，北京时间 26 日 15:05",
+        "observationIds": [
+          "observation-14"
+        ]
+      },
+      {
+        "id": "64604a395774d7aa",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34785703",
+        "title": "受访书商的询价单与31批运输记录是两类证据。",
+        "evidenceKind": "page",
+        "timeEvidence": "原页 25 日 16:42（北京时间）",
+        "observationIds": [
+          "observation-15"
+        ]
+      },
+      {
+        "id": "f35177b5959bc20e",
+        "url": "https://m.thepaper.cn/newsDetail_forward_34780680",
+        "title": "改编版把霍女写成纸人，又把她放进另一篇《瘦马》。",
+        "evidenceKind": "page",
+        "timeEvidence": "原页 26 日 15:35（北京时间）",
+        "observationIds": [
+          "observation-16"
+        ]
+      },
+      {
+        "id": "ac50bd137efd4f46",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755235.shtml",
+        "title": "张国强回忆第一次演高城和整编后那场戏，导演态度发生变化。",
+        "evidenceKind": "page",
+        "timeEvidence": "原页 26 日 15:33（北京时间）",
+        "observationIds": [
+          "observation-17"
+        ]
+      },
+      {
+        "id": "8763110b33dca219",
+        "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+        "title": "钱德拉望远镜的X射线数据参与绘制NGC 2264，彩点是年轻恒星。",
+        "evidenceKind": "page",
+        "timeEvidence": "报道 Published 时间 2026-12-24T14:22:48.867Z，北京时间 24 日 22:22",
+        "observationIds": [
+          "observation-18"
+        ]
+      },
+      {
+        "id": "75529edc6816e37c",
+        "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
+        "title": "年度网络观察提到德里一场有64只候选狗的选举。",
+        "evidenceKind": "page",
+        "timeEvidence": "报道 Published 时间 2026-12-26T02:46:24.760Z，北京时间 26 日 10:46",
+        "observationIds": [
+          "observation-20"
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "train",
+        "title": "周末的成昆线",
+        "priority": "focus",
+        "reason": "用通勤者的一句话对照四年的客流总数。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-1",
+          "observation-4"
+        ],
+        "candidateIds": [
+          "a815c2df1c0ccb56"
+        ],
+        "itemIds": [
+          "train"
+        ],
+        "materials": [
+          {
+            "kind": "report",
+            "purpose": "用通勤者的一句话对照四年的客流总数。",
+            "status": "ready",
+            "sourceIds": [
+              "train"
+            ]
+          },
+          {
+            "kind": "voice",
+            "purpose": "周末的成昆线的具名声音",
+            "status": "ready",
+            "sourceIds": [
+              "train"
+            ]
+          },
+          {
+            "kind": "image",
+            "purpose": "周末的成昆线的原页画面",
+            "status": "ready",
+            "imagePaths": [
+              "/images/20261226/26-0.jpg",
+              "/images/20261226/26-2.jpg"
+            ],
+            "sourceIds": [
+              "train"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quake",
+        "title": "同一次震动的两个数字",
+        "priority": "focus",
+        "reason": "百度与微博同时观察到泸州、重庆两地的关注。区分上午、下午与自动、正式测定，核对截图语境。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-21",
+          "observation-22",
+          "observation-25",
+          "observation-7",
+          "observation-6",
+          "observation-5",
+          "observation-8"
+        ],
+        "candidateIds": [
+          "fb0769818d02fb69",
+          "429bc4b9d1384181",
+          "58d1c5b16d351c8e",
+          "ae8fdf72b0b27936"
+        ],
+        "itemIds": [
+          "quake"
+        ],
+        "materials": [
+          {
+            "kind": "report",
+            "purpose": "百度与微博同时观察到泸州、重庆两地的关注。区分上午、下午与自动、正式测定，核对截图语境。",
+            "status": "ready",
+            "sourceIds": [
+              "final",
+              "initial",
+              "am",
+              "local"
+            ]
+          },
+          {
+            "kind": "voice",
+            "purpose": "同一次震动的两个数字的具名声音",
+            "status": "ready",
+            "sourceIds": [
+              "initial",
+              "local",
+              "final"
+            ]
+          },
+          {
+            "kind": "image",
+            "purpose": "同一次震动的两个数字的原页画面",
+            "status": "ready",
+            "imagePaths": [
+              "/images/20261226/m0.jpg"
+            ],
+            "sourceIds": [
+              "local"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sea",
+        "title": "海上的寒潮",
+        "priority": "support",
+        "reason": "天气榜单之外，海事部门给出停航范围与统计时点。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-26",
+          "observation-1",
+          "observation-9"
+        ],
+        "candidateIds": [
+          "679306a164dc0754"
+        ],
+        "itemIds": [
+          "sea"
+        ],
+        "materials": [
+          {
+            "kind": "report",
+            "purpose": "天气榜单之外，海事部门给出停航范围与统计时点。",
+            "status": "ready",
+            "sourceIds": [
+              "sea"
+            ]
+          },
+          {
+            "kind": "image",
+            "purpose": "海上的寒潮的原页画面",
+            "status": "ready",
+            "imagePaths": [
+              "/images/20261226/15-0.jpg"
+            ],
+            "sourceIds": [
+              "sea"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tax",
+        "title": "手机里的个税入口",
+        "priority": "support",
+        "reason": "核对更名版本及更新说明，避免推断政策。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-23",
+          "observation-10"
+        ],
+        "candidateIds": [
+          "c68afaa4432e2e4c"
+        ],
+        "itemIds": [
+          "tax"
+        ],
+        "materials": [
+          {
+            "kind": "report",
+            "purpose": "核对更名版本及更新说明，避免推断政策。",
+            "status": "ready",
+            "sourceIds": [
+              "tax"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "village",
+        "title": "一人公司的合作者",
+        "priority": "support",
+        "reason": "由陶艺师讲清一家工坊如何与农场合作。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-1",
+          "observation-11"
+        ],
+        "candidateIds": [
+          "a3b269ba1fff8686"
+        ],
+        "itemIds": [
+          "village"
+        ],
+        "materials": [
+          {
+            "kind": "report",
+            "purpose": "由陶艺师讲清一家工坊如何与农场合作。",
+            "status": "ready",
+            "sourceIds": [
+              "village"
+            ]
+          },
+          {
+            "kind": "voice",
+            "purpose": "一人公司的合作者的具名声音",
+            "status": "ready",
+            "sourceIds": [
+              "village"
+            ]
+          },
+          {
+            "kind": "image",
+            "purpose": "一人公司的合作者的原页画面",
+            "status": "ready",
+            "imagePaths": [
+              "/images/20261226/10-0.jpg"
+            ],
+            "sourceIds": [
+              "village"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "first",
+        "title": "首发车里的人",
+        "priority": "support",
+        "reason": "让乘客自己拍车窗的细节接住前文的回家线路。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-1",
+          "observation-12"
+        ],
+        "candidateIds": [
+          "04b338a0cff5fa66"
+        ],
+        "itemIds": [
+          "first"
+        ],
+        "materials": [
+          {
+            "kind": "report",
+            "purpose": "让乘客自己拍车窗的细节接住前文的回家线路。",
+            "status": "ready",
+            "sourceIds": [
+              "first"
+            ]
+          },
+          {
+            "kind": "image",
+            "purpose": "首发车里的人的原页画面",
+            "status": "ready",
+            "imagePaths": [
+              "/images/20261226/2-6.jpg"
+            ],
+            "sourceIds": [
+              "first"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ukraine",
+        "title": "停火之后",
+        "priority": "support",
+        "reason": "分清基辅的通报和扎波罗热的画面。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-13"
+        ],
+        "candidateIds": [
+          "04dbb16c90e8cf45"
+        ],
+        "itemIds": [
+          "ukraine"
+        ],
+        "materials": [
+          {
+            "kind": "report",
+            "purpose": "分清基辅的通报和扎波罗热的画面。",
+            "status": "ready",
+            "sourceIds": [
+              "ukraine"
+            ]
+          },
+          {
+            "kind": "image",
+            "purpose": "停火之后的原页画面",
+            "status": "ready",
+            "imagePaths": [
+              "/images/20261226/30-0.jpg"
+            ],
+            "sourceIds": [
+              "ukraine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "press",
+        "title": "巴基斯坦的禁令",
+        "priority": "support",
+        "reason": "保留监管方与媒体双方说法，标明共同采访来源。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-14"
+        ],
+        "candidateIds": [
+          "f6bf7f2272b83ad6"
+        ],
+        "itemIds": [
+          "press"
+        ],
+        "materials": [
+          {
+            "kind": "report",
+            "purpose": "保留监管方与媒体双方说法，标明共同采访来源。",
+            "status": "ready",
+            "sourceIds": [
+              "press"
+            ]
+          },
+          {
+            "kind": "voice",
+            "purpose": "巴基斯坦的禁令的具名声音",
+            "status": "ready",
+            "sourceIds": [
+              "press"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "books",
+        "title": "书店的大宗询价",
+        "priority": "focus",
+        "reason": "从异常订单追到运输记录，辨明估算与可核实的边界。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-24",
+          "observation-15"
+        ],
+        "candidateIds": [
+          "64604a395774d7aa"
+        ],
+        "itemIds": [
+          "books"
+        ],
+        "materials": [
+          {
+            "kind": "feature",
+            "purpose": "从异常订单追到运输记录，辨明估算与可核实的边界。",
+            "status": "ready",
+            "sourceIds": [
+              "books"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "liaozhai",
+        "title": "短片怎样改写古典小说",
+        "priority": "focus",
+        "reason": "从一处改名追到跨篇改编，比较原作与动画。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-28",
+          "observation-16"
+        ],
+        "candidateIds": [
+          "f35177b5959bc20e"
+        ],
+        "itemIds": [
+          "liaozhai"
+        ],
+        "materials": [
+          {
+            "kind": "feature",
+            "purpose": "从一处改名追到跨篇改编，比较原作与动画。",
+            "status": "ready",
+            "sourceIds": [
+              "liaozhai"
+            ]
+          },
+          {
+            "kind": "image",
+            "purpose": "短片怎样改写古典小说的原页画面",
+            "status": "ready",
+            "imagePaths": [
+              "/images/20261226/m3.jpg"
+            ],
+            "sourceIds": [
+              "liaozhai"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tv",
+        "title": "高城的那场戏",
+        "priority": "support",
+        "reason": "回到演员的回忆，确认是剧中对手戏的画面。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-27",
+          "observation-17"
+        ],
+        "candidateIds": [
+          "ac50bd137efd4f46"
+        ],
+        "itemIds": [
+          "tv"
+        ],
+        "materials": [
+          {
+            "kind": "report",
+            "purpose": "回到演员的回忆，确认是剧中对手戏的画面。",
+            "status": "ready",
+            "sourceIds": [
+              "tv"
+            ]
+          },
+          {
+            "kind": "voice",
+            "purpose": "高城的那场戏的具名声音",
+            "status": "ready",
+            "sourceIds": [
+              "tv"
+            ]
+          },
+          {
+            "kind": "image",
+            "purpose": "高城的那场戏的原页画面",
+            "status": "ready",
+            "imagePaths": [
+              "/images/20261226/tv.jpg"
+            ],
+            "sourceIds": [
+              "tv"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "star",
+        "title": "X射线与星团",
+        "priority": "support",
+        "reason": "用星团的实际观测合成图解释颜色。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-18"
+        ],
+        "candidateIds": [
+          "8763110b33dca219"
+        ],
+        "itemIds": [
+          "star"
+        ],
+        "materials": [
+          {
+            "kind": "report",
+            "purpose": "用星团的实际观测合成图解释颜色。",
+            "status": "ready",
+            "sourceIds": [
+              "star"
+            ]
+          },
+          {
+            "kind": "image",
+            "purpose": "X射线与星团的原页画面",
+            "status": "ready",
+            "imagePaths": [
+              "/images/20261226/45-0.jpg"
+            ],
+            "sourceIds": [
+              "star"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dim-sum",
+        "title": "学徒最怕做的点心",
+        "priority": "support",
+        "reason": "分清报道时点与拍摄日期，找厨师对重复劳动的短引。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-1",
+          "observation-19"
+        ],
+        "candidateIds": [
+          "514902e44a2293d6"
+        ],
+        "itemIds": [
+          "dim-sum"
+        ],
+        "materials": [
+          {
+            "kind": "report",
+            "purpose": "分清报道时点与拍摄日期，找厨师对重复劳动的短引。",
+            "status": "ready",
+            "sourceIds": [
+              "dim-sum"
+            ]
+          },
+          {
+            "kind": "voice",
+            "purpose": "学徒最怕做的点心的具名声音",
+            "status": "ready",
+            "sourceIds": [
+              "dim-sum"
+            ]
+          },
+          {
+            "kind": "image",
+            "purpose": "学徒最怕做的点心的原页画面",
+            "status": "ready",
+            "imagePaths": [
+              "/images/20261226/11-1.jpg"
+            ],
+            "sourceIds": [
+              "dim-sum"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dogs",
+        "title": "德里的候选狗",
+        "priority": "support",
+        "reason": "以照片和投票玩法结束。",
+        "decision": "selected",
+        "observationIds": [
+          "observation-20"
+        ],
+        "candidateIds": [
+          "75529edc6816e37c"
+        ],
+        "itemIds": [
+          "dogs"
+        ],
+        "materials": [
+          {
+            "kind": "light",
+            "purpose": "以照片和投票玩法结束。",
+            "status": "ready",
+            "sourceIds": [
+              "dogs"
+            ]
+          },
+          {
+            "kind": "image",
+            "purpose": "德里的候选狗的原页画面",
+            "status": "ready",
+            "imagePaths": [
+              "/images/20261226/51-2.png"
+            ],
+            "sourceIds": [
+              "dogs"
+            ]
+          }
+        ]
+      }
+    ],
+    "unobservedPlatforms": [
+      "抖音",
+      "B站",
+      "头条",
+      "Google 新闻",
+      "X",
+      "Reddit",
+      "YouTube",
+      "Bluesky"
+    ]
+  },
+  "editorialReview": {
+    "decision": "approved",
+    "reviewedAt": "2026-12-26T16:46:13Z",
+    "imageRelevance": "逐张对照原报道和画面，区分两条不同铁路、停工前的撤离与停航统计、基辅消息与扎波罗热照片。",
+    "voiceDiversity": "原帖速报、异地读者的留言和记者采访分开署名。半岛电视台和巴方说法共用一篇 BBC 报道。",
+    "readingOrder": "从车站进入，泸县按两次实震和两版速报展开，中段短讯，长文看调查方法与改编，末尾是德里的候选狗。",
+    "coverage": "交通与民生、震情、商业、国际新闻、出版、影视、天文、饮食与动物。",
+    "acceptance": {
+      "fingerprint": "2b76bad41fd440b121934dedbd1accbff735b3141772fa447ee520b584750aae",
+      "contentFingerprint": "7000455a01e066787abc2063aecd2713e0fc1b7c91f2081bcc32950adeb24a8f",
+      "decision": "approved",
+      "reviewer": "Codex 编辑复核",
+      "reviewedAt": "2026-12-26T16:46:13Z",
+      "assessments": {
+        "voices": {
+          "verdict": "pass",
+          "itemIds": [
+            "quake",
+            "press",
+            "train",
+            "village",
+            "dim-sum"
+          ],
+          "evidence": "台网自动测定保留限定语，正式测定为转述，震感留言注明截图与报道时间。巴方与半岛电视台共用 BBC 原文，译摘单列。另有乘客、工坊主和厨师自己的短句。"
+        },
+        "images": {
+          "verdict": "pass",
+          "itemIds": [
+            "train",
+            "sea",
+            "quake",
+            "ukraine",
+            "star",
+            "dogs"
+          ],
+          "evidence": "对照 12 张图和图注。新成昆铁路与济滨高铁分别署名，海事撤离注明前一日，住宅楼照片定位到扎波罗热，星团标伪彩色。地图有原图入口。"
+        },
+        "agenda": {
+          "verdict": "pass",
+          "itemIds": [
+            "train",
+            "quake",
+            "tax",
+            "press",
+            "books",
+            "liaozhai"
+          ],
+          "evidence": "从两榜交集的震情追到四个出处，区分两次地震和对下午一次的两版测定。更名短讯不延伸为政策判断。补入国际、出版调查及改编分析。中新系、BBC 占主来源的 10/14，独立社交原帖有限。"
+        },
+        "reading": {
+          "verdict": "pass",
+          "itemIds": [
+            "train",
+            "tax",
+            "books",
+            "liaozhai",
+            "dim-sum",
+            "dogs"
+          ],
+          "evidence": "从车灯和周末通勤进入，短讯压缩为一段。两篇深读各有一个可循的具体问题，最后一张给三只参选犬，结束在投票故事。"
+        }
+      },
+      "screens": [
+        {
+          "viewport": "desktop",
+          "verdict": "pass",
+          "itemIds": [
+            "train",
+            "quake",
+            "village",
+            "press",
+            "tv",
+            "dogs"
+          ],
+          "evidence": "1250×785 复测右栏随滚动高亮。地震出处展开显示两榜观测，国际报道的转述与译摘区分清楚。检查夜间模式，12 张正文图片均有非零解码宽度。"
+        },
+        {
+          "viewport": "mobile",
+          "verdict": "pass",
+          "itemIds": [
+            "train",
+            "quake",
+            "tax",
+            "books",
+            "liaozhai",
+            "dogs"
+          ],
+          "evidence": "390×844 实测目录筛选跳到购书调查。360×760 核验试刊时间、首图放大和关闭、短讯、改编剧照、三犬收尾。页面宽和滚动宽均 360，12 张图均成功加载。"
+        }
+      ],
+      "findings": [
+        {
+          "status": "resolved",
+          "problem": "首次跨多张图跳转可能落在前一条。",
+          "resolution": "在草稿和生产页均按实际尺寸预留空间，1280 与 390 宽复测第 2、9、14 条。"
+        },
+        {
+          "status": "resolved",
+          "problem": "桌面跳转第 2 条后目录消失。",
+          "resolution": "移除与工具类重名的选择器，复测右栏和当前高亮。"
+        },
+        {
+          "status": "resolved",
+          "problem": "窄屏漏显截稿时间。",
+          "resolution": "允许日期行换行，360 像素复测可见 19:27。"
+        },
+        {
+          "status": "resolved",
+          "problem": "基辅报道的配图为另一座城市。",
+          "resolution": "正文补入扎波罗热住宅楼受袭情况，与图注共同指明拍摄城市。"
+        }
+      ],
+      "omissions": []
+    }
+  },
+  "pilot": true
+}

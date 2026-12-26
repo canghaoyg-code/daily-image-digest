@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { checkFile } from "../lib/content-files.mjs";
 import { editionOrder } from "../lib/editorial.mjs";
@@ -21,7 +22,14 @@ for (const id of catalog.editions) {
   const publishing = changed.has(path) && id !== "2026-08-30-evening" || args.includes("--publish") && id === catalog.latest;
   const report = await checkFile(path, {forPublication: publishing});
   if (report.edition.id !== id || !["legacy", "published"].includes(report.edition.status)) report.errors.push("目录只能引用 ID 一致的正式期号");
-  console.log(JSON.stringify({id, ...report, edition:undefined}, null, 2));
+  console.log(JSON.stringify({id, ...report, edition:undefined, sizes:undefined}, null, 2));
+  if (report.errors.length) failed = true;
+}
+if (existsSync("content/pilot.json")) {
+  const file = "content/pilot.json";
+  const report = await checkFile(file, {checkRenderer:changed.has(file)});
+  if (report.edition.status !== "pilot" || catalog.editions.includes(report.edition.id)) report.errors.push("试刊必须独立于正式期号库");
+  console.log(JSON.stringify({pilot:report.edition.id, ...report, edition:undefined, sizes:undefined}, null, 2));
   if (report.errors.length) failed = true;
 }
 if (failed) process.exitCode = 1;

@@ -9,7 +9,8 @@ for (const route of release.routes) {
   const page = await fetch(new URL(route.slice(1), base), {signal:AbortSignal.timeout(20000)});
   if (!page.ok) throw new Error(`页面不可访问：${route} ${page.status}`);
   const html = await page.text();
-  const expected = route === "/" ? release.edition : route.match(/^\/editions\/([^/]+)\/$/)?.[1];
+  const expected = route === "/" ? release.edition : route === "/pilot/" ? release.pilot : route.match(/^\/editions\/([^/]+)\/$/)?.[1];
+  if ((route === "/pilot/" || route === "/" && release.edition === release.pilot) && !html.includes("改版试刊")) throw new Error("缺少试刊标识");
   if (expected && !html.includes(`data-edition-id="${expected}"`)) throw new Error(`线上期号不符：${route}`);
 }
 console.log(`Pages 验证成功：${release.edition} · ${commit}`);
